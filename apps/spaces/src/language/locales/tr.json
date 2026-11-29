@@ -1,11 +1,11 @@
 {
     "languages": {
-        "en": "",
-        "es": "",
-        "fr": "",
-        "cn": "",
-        "ar": "",
-        "ru": ""
+        "en": "İngilizce",
+        "es": "İspanyolca",
+        "fr": "Fransızca",
+        "cn": "Çince (Basitleştirilmiş)",
+        "ar": "Arapça",
+        "ru": "Rusça"
     },
     "sidebar": {
         "quizzes": "",
@@ -1174,7 +1174,7 @@
         "question_created_2": ""
     },
     "loading_messages": {
-        "loading": "",
+        "loading": "Yükleniyor...",
         "saving": "",
         "duplicating": "",
         "learners": "",
@@ -1270,10 +1270,10 @@
         }
     },
     "beta": {
-        "label": "",
-        "message": "",
-        "click_here": "",
-        "feedback_text": ""
+        "label": "BETA",
+        "message": "Shira geliştirme aşamasında olduğundan sorunlar yaşayabilirsiniz.",
+        "click_here": "Buraya tıklayın",
+        "feedback_text": "ve geri bildiriminizi paylaşın veya Shira için sırada ne olduğunu öğrenin!"
     },
     "left_menu": {
         "dashboard": "",
