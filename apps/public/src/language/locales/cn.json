@@ -47,12 +47,12 @@
             "title": "使用说明",
             "question_count": "本测验包含 {{count}} 道题目",
             "explanation_1": "本测验包含 10 道题目。",
-            "explanation_2": "对于每道题目，请判断所示消息看似钓鱼攻击或正规内容。",
+            "explanation_2": "每道题请选择以下选项之一：",
             "explanation_3": "如果不确定，可以选择“不确定”。",
             "footer_title": "测验简介",
             "next": "好的",
             "learn_more": "了解更多",
-            "disclaimer": "Shira collects limited data about your usage."
+            "disclaimer": "Shira 仅收集少量有关您使用情况的数据。"
         },
         "answers": {
             "options": {
@@ -79,16 +79,16 @@
             "cancel": "取消"
         },
         "data_collection": {
-            "percentage_of_learners": "c. The percentage of learners assigned this quiz who have completed it",
-            "your_score": "b. Your score for each question",
+            "percentage_of_learners": "c. 在被分配此测验的学习者中，已完成测验者的百分比",
+            "your_score": "b. 您每道题的分数",
             "understand": "我明白",
-            "only_datetime": "When you take this quiz, Shira will only track the date and time you take the quiz.",
-            "total_quiz_score": "a. Your total quiz score",
+            "only_datetime": "当您参加此测验时，Shira 只会记录您参加测验的日期和时间。",
+            "total_quiz_score": "a. 您的测验总分",
             "learn_more": "了解更多",
-            "title": "Data collection",
-            "2_results": "2. Results:",
-            "1_date_time": "1. The date and time when you take the quiz",
-            "intro": "When you take this quiz, Shira will only track:"
+            "title": "数据收集",
+            "2_results": "2. 测验结果:",
+            "1_date_time": "1. 您参加测验的日期和时间",
+            "intro": "当您参加此测验时，Shira 只会追踪以下信息："
         },
         "note": {
             "title": "注意"
@@ -130,7 +130,7 @@
         "heavy_subtitle_2": "{{correctQuestions}} 道题目，共 {{questions}} 道 ",
         "heavy_subtitle_3": "题目。",
         "greeting_title": "感谢使用 Shira！",
-        "assessment_subtitle": "You've completed the quiz."
+        "assessment_subtitle": "您已完成测验。"
     },
     "about": {
         "title": "关于",
