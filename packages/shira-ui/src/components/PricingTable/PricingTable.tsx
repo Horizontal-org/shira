@@ -311,6 +311,7 @@ const SectionTitle = styled.div<{ $isFirst?: boolean }>`
 
 const EmptySectionCell = styled.div<{ $isFirst?: boolean }>`
   padding-top: ${(props) => (props.$isFirst ? "30px" : "62px")};
+  border-inline-start: 1px solid ${(props) => props.theme.colors.light.paleGrey};
   border-bottom: 1px solid ${(props) => props.theme.colors.light.paleGrey};
 `;
 
@@ -333,6 +334,7 @@ const ValueCell = styled(Body3)`
   display: flex;
   justify-content: center;
   align-items: center;
+  border-inline-start: 1px solid ${(props) => props.theme.colors.light.paleGrey};
   border-bottom: 1px solid ${(props) => props.theme.colors.light.paleGrey};
 `;
 
