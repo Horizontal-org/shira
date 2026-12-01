@@ -191,7 +191,7 @@ const Content = styled.div`
 
 const PlansList = styled.div`
   display: grid;
-  grid-template-columns: minmax(320px, 1.45fr) repeat(3, minmax(240px, 1fr));
+  grid-template-columns: 320px repeat(3, minmax(240px, 1fr));
   gap: 24px;
 
   @media (max-width: ${(props) => props.theme.breakpoints.md}) {
@@ -294,7 +294,7 @@ const ComparisonScroller = styled.div`
 
 const ComparisonTable = styled.div`
   display: grid;
-  grid-template-columns: minmax(320px, 1.45fr) repeat(3, minmax(240px, 1fr));
+  grid-template-columns: 320px repeat(3, minmax(240px, 1fr));
   min-width: 1120px;
 `;
 
@@ -319,7 +319,7 @@ const FeatureCell = styled.div`
   display: flex;
   align-items: center;
   gap: 8px;
-  padding: 18px 32px;
+  padding: 18px 8px 18px 32px;
   border-bottom: 1px solid ${(props) => props.theme.colors.light.paleGrey};
 `;
 
