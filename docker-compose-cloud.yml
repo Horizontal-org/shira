@@ -104,6 +104,7 @@ services:
       TZ: "${TZ:-UTC}"
       SPACES_DOMAIN: "${SPACES_DOMAIN}"
       QUIZ_DOMAIN: "${QUIZ_DOMAIN}"
+      PUBLIC_URL: "${PUBLIC_URL}"
   library:
     image: "horizontalorg/shira-library:main"
     depends_on:
