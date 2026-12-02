@@ -176,7 +176,6 @@ export const PricingTable: FunctionComponent<PricingTableProps> = ({
 
 const SectionFragment = styled.div`
   display: contents;
- 
 `;
 
 const FeatureRowFragment = styled.div`
@@ -191,8 +190,8 @@ const Content = styled.div`
 
 const PlansList = styled.div`
   display: grid;
-  grid-template-columns: minmax(320px, 1.45fr) repeat(3, minmax(240px, 1fr));
-  gap: 24px;
+  grid-template-columns: 320px repeat(3, 260px);
+  justify-content: center;
 
   @media (max-width: ${(props) => props.theme.breakpoints.md}) {
     grid-template-columns: 1fr;
@@ -204,6 +203,7 @@ const PlanCard = styled.div<{ $isHighlighted?: boolean }>`
   min-height: 270px;
   display: flex;
   flex-direction: column;
+  margin-inline: 12px;
   padding: 28px 24px 22px;
   border: 1px solid ${(props) => props.theme.colors.dark.lightGrey};
   border-radius: 36px;
@@ -214,6 +214,7 @@ const PlanCard = styled.div<{ $isHighlighted?: boolean }>`
     min-height: unset;
     width: min(100%, 720px);
     justify-self: center;
+    margin-inline: 0;
   }
 
   @media (max-width: ${(props) => props.theme.breakpoints.sm}) {
@@ -294,7 +295,8 @@ const ComparisonScroller = styled.div`
 
 const ComparisonTable = styled.div`
   display: grid;
-  grid-template-columns: minmax(320px, 1.45fr) repeat(3, minmax(240px, 1fr));
+  grid-template-columns: 320px repeat(3, 260px);
+  justify-content: center;
   min-width: 1120px;
 `;
 
@@ -311,6 +313,7 @@ const SectionTitle = styled.div<{ $isFirst?: boolean }>`
 
 const EmptySectionCell = styled.div<{ $isFirst?: boolean }>`
   padding-top: ${(props) => (props.$isFirst ? "30px" : "62px")};
+  border-inline-start: 1px solid ${(props) => props.theme.colors.light.paleGrey};
   border-bottom: 1px solid ${(props) => props.theme.colors.light.paleGrey};
 `;
 
@@ -318,7 +321,7 @@ const FeatureCell = styled.div`
   display: flex;
   align-items: center;
   gap: 8px;
-  padding: 18px 32px;
+  padding: 18px 8px 18px 32px;
   border-bottom: 1px solid ${(props) => props.theme.colors.light.paleGrey};
 `;
 
@@ -333,6 +336,7 @@ const ValueCell = styled(Body3)`
   display: flex;
   justify-content: center;
   align-items: center;
+  border-inline-start: 1px solid ${(props) => props.theme.colors.light.paleGrey};
   border-bottom: 1px solid ${(props) => props.theme.colors.light.paleGrey};
 `;
 
