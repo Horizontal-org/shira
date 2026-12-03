@@ -50,15 +50,17 @@ export const Attachment: FunctionComponent<Props> = ({ name, explanationPosition
         :
       <Card data-explanation={explanationPosition}>
         <IconInfoWrapper>
-          <AttachmentFolder bgColor={colorPair.main}>
-            <AttachmentFolderType smaller={getIcon(name).length > 3}>{getIcon(name)}</AttachmentFolderType>
-          </AttachmentFolder>
-          <RibbonContainer>
+          <FileIcon>
+            <AttachmentFolder bgColor={colorPair.main}>
+              <AttachmentFolderType smaller={getIcon(name).length > 3}>{getIcon(name)}</AttachmentFolderType>
+            </AttachmentFolder>
+            <RibbonContainer>
               <svg xmlns="http://www.w3.org/2000/svg"  viewBox="0 0 20 10" width="21px">
               <path id="ribbon" fill={colorPair.highlight} stroke="none" d="M0,10 L0,0 L10,10"/>
               <path id="ribbon" fill={backgroundColor} stroke="none" d="M0,0 L10,0 L10,12"></path>
               </svg>
-          </RibbonContainer>
+            </RibbonContainer>
+          </FileIcon>
           <InfoContainer>
             <Filename>
               {name}
@@ -79,11 +81,20 @@ export const Attachment: FunctionComponent<Props> = ({ name, explanationPosition
 
 // TODO (alex 2026-09-23): need to source + add 'whatsapp forward button' (two rightward oriented bendy arrows) that appears in caro's screenshots
 
-const RibbonContainer = styled.div`
+const FileIcon = styled.div`
   position: relative;
-  top: -12px;
-  inset-inline-end: 17px;
-  width: 0px;
+  flex: 0 0 26px;
+  width: 26px;
+  height: 30px;
+  direction: ltr;
+`
+
+const RibbonContainer = styled.div`
+  position: absolute;
+  top: -2px;
+  left: 16px;
+  width: 21px;
+  height: 10px;
 `
 
 const MetadataContainer = styled.div`
