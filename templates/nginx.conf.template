@@ -15,6 +15,12 @@ server {
   index index.html index.htm;
   error_page 404 /404.html;
 
+  location /runtime-config.js {
+    default_type application/javascript;
+    add_header Cache-Control "no-store";
+    return 200 'window.RUNTIME_CONFIG = { PUBLIC_QUIZ_URL: "${PUBLIC_URL}" };';
+  }
+
   location / {
     try_files $uri $uri/ /index.html;
 

@@ -43,22 +43,18 @@ const getIcon = (name: string) => {
 
 export const Attachment: FunctionComponent<Props> = ({ name, explanationPosition }) => {
   const colorPair = getColor(name)
-  const backgroundColor = "#F5F6F6"
   return (
     <Wrapper>
       {getExtension(name) === "PDF" ? <BlurredPDF name={name}/>
         :
       <Card data-explanation={explanationPosition}>
         <IconInfoWrapper>
-          <AttachmentFolder bgColor={colorPair.main}>
-            <AttachmentFolderType smaller={getIcon(name).length > 3}>{getIcon(name)}</AttachmentFolderType>
-          </AttachmentFolder>
-          <RibbonContainer>
-              <svg xmlns="http://www.w3.org/2000/svg"  viewBox="0 0 20 10" width="21px">
-              <path id="ribbon" fill={colorPair.highlight} stroke="none" d="M0,10 L0,0 L10,10"/>
-              <path id="ribbon" fill={backgroundColor} stroke="none" d="M0,0 L10,0 L10,12"></path>
-              </svg>
-          </RibbonContainer>
+          <FileIcon>
+            <AttachmentFolder bgColor={colorPair.main}>
+              <AttachmentFolderType smaller={getIcon(name).length > 3}>{getIcon(name)}</AttachmentFolderType>
+            </AttachmentFolder>
+            <FoldedCorner color={colorPair.highlight} />
+          </FileIcon>
           <InfoContainer>
             <Filename>
               {name}
@@ -79,42 +75,57 @@ export const Attachment: FunctionComponent<Props> = ({ name, explanationPosition
 
 // TODO (alex 2026-09-23): need to source + add 'whatsapp forward button' (two rightward oriented bendy arrows) that appears in caro's screenshots
 
-const RibbonContainer = styled.div`
+const FileIcon = styled.div`
   position: relative;
-  top: -12px;
-  inset-inline-end: 17px;
-  width: 0px;
+  flex: 0 0 26px;
+  width: 26px;
+  height: 30px;
+  direction: ltr;
+`
+
+const FoldedCorner = styled.div<{color: string}>`
+  position: absolute;
+  top: 0;
+  right: 0;
+  width: 9px;
+  height: 9px;
+  background: ${props => props.color};
+  clip-path: polygon(0 0, 0 100%, 100% 100%);
 `
 
 const MetadataContainer = styled.div`
   display: flex;
-  font-size: 0.8rem;
+  font-size: 13px;
   color: gray;
-  gap: 0.25rem;
+  gap: 4px;
 `
 const CenterDot = styled.span`
   font-size: 16px;
-  margin-top: -0.15rem;
+  margin-top: -2px;
   font-weight: bold;
 `
 const IconInfoWrapper = styled.div`
   display: flex;
-  gap: 0.5rem;
-  width: 14.5rem;
+  direction: ltr;
+  gap: 8px;
+  width: 232px;
+  max-width: 100%;
 `
 
 const InfoContainer = styled.div`
   display: flex;
   flex-direction: column;
-  gap: 0.025rem;
+  gap: 1px;
+  min-width: 0;
 `
 
 const Filename = styled.div`
-  width: calc(14.5rem - 40px);
+  width: 192px;
   text-overflow: ellipsis;
   overflow: hidden;
   white-space: nowrap;
   color: #333;
+  font-size: 14px;
 `
 const AttachmentFolder = styled("div")<{bgColor: string}>`
   display: flex;
@@ -124,6 +135,7 @@ const AttachmentFolder = styled("div")<{bgColor: string}>`
   height: 30px;
   background: ${props => props.bgColor};
   border-radius: 0.25rem;
+  clip-path: polygon(0 0, calc(100% - 9px) 0, 100% 9px, 100% 100%, 0 100%);
 `
 
 const AttachmentFolderType = styled("div")<{smaller: boolean}>`
@@ -161,7 +173,7 @@ const Card = styled.div`
     font-size: 9px;
     color: #667781;
     float: right;
-    padding-top: 2px;    
+    padding-top: 2px;
     font-weight: 200;
     margin-bottom: -2px;
   }
