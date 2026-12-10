@@ -1,4 +1,5 @@
 const { spawn } = require('node:child_process');
+const fs = require('node:fs');
 const path = require('node:path');
 
 const rootDir = path.resolve(__dirname, '..');
@@ -60,6 +61,15 @@ function startServer(name) {
     ...e2eEnv,
     ...service.env,
   };
+
+  if (name === 'spaces') {
+    const runtimeConfigPath = path.join(rootDir, 'apps/spaces/public/runtime-config.js');
+    const publicUrl = env.REACT_APP_PUBLIC_URL || 'http://localhost:3001';
+    fs.writeFileSync(
+      runtimeConfigPath,
+      `window.RUNTIME_CONFIG = { PUBLIC_QUIZ_URL: ${JSON.stringify(publicUrl)} };\n`,
+    );
+  }
 
   const child = spawn(process.execPath, service.args, {
     cwd: path.join(rootDir, service.cwd),
