@@ -84,9 +84,9 @@ export const EntityFlowHeader: FunctionComponent<Props> = ({
           <Button
             id="question-flow-header-next"
             color={defaultTheme.colors.green7}
-            rightIcon={primaryButtonText === t('buttons.save')
-              ? <IoSaveSharp size={16} />
-              : <FiChevronRight data-mirror-rtl size={16} />}
+            {...(primaryButtonText === t('buttons.save')
+              ? { leftIcon: <IoSaveSharp size={16} /> }
+              : { rightIcon: <FiChevronRight data-mirror-rtl size={16} /> })}
             disabled={disableNext || isProcessing}
             onClick={onNext}
             text={primaryButtonText}
