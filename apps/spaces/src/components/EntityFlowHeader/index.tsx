@@ -9,6 +9,7 @@ import {
   defaultTheme
 } from "@horizontal-org/shira-ui"
 import { FiChevronLeft, FiChevronRight } from "react-icons/fi";
+import { IoSaveSharp } from "react-icons/io5";
 import { useTranslation } from "react-i18next";
 import { useParams } from "react-router-dom";
 
@@ -83,7 +84,9 @@ export const EntityFlowHeader: FunctionComponent<Props> = ({
           <Button
             id="question-flow-header-next"
             color={defaultTheme.colors.green7}
-            rightIcon={<FiChevronRight data-mirror-rtl size={16} />}
+            rightIcon={primaryButtonText === t('buttons.save')
+              ? <IoSaveSharp size={16} />
+              : <FiChevronRight data-mirror-rtl size={16} />}
             disabled={disableNext || isProcessing}
             onClick={onNext}
             text={primaryButtonText}
