@@ -99,7 +99,7 @@ services:
     - "library"
     - "payments"
     ports:
-    - '127.0.0.1:3000:80'
+    - '${FRONTEND_BIND}:80'
     environment:
       TZ: "${TZ:-UTC}"
       SPACES_DOMAIN: "${SPACES_DOMAIN}"
@@ -111,7 +111,7 @@ services:
       db:
         condition: "service_healthy"
     ports:
-    - "127.0.0.1:3006:3000"
+    - "${LIBRARY_BIND}:3000"
     networks:
     - "shira"
     restart: "unless-stopped"
@@ -133,7 +133,7 @@ services:
   payments:
     image: "horizontalorg/shira-payments:${VERSION:-latest}"
     ports:
-    - "127.0.0.1:3005:3000"
+    - "${PAYMENTS_BIND}:3000"
     networks:
     - "shira"
     depends_on:
