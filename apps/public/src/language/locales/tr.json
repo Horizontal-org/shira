@@ -1,0 +1,274 @@
+{
+    "languages": {
+        "en": "İngilizce",
+        "es": "İspanyolca",
+        "fr": "Fransızca",
+        "cn": "Çince (Basitleştirilmiş)",
+        "ar": "Arapça",
+        "ru": "Rusça"
+    },
+    "beta": {
+        "label": "BETA",
+        "message": "Shira geliştirme aşamasında olduğundan sorunlar yaşayabilirsiniz.",
+        "feedback_text": "ve geri bildiriminizi paylaşın veya Shira için sırada ne olduğunu öğrenin!",
+        "click_here": "Buraya tıklayın"
+    },
+    "welcome": {
+        "title": "Bir Shira sınavına katılın",
+        "subtitle": "Gereksinimlerinize uygun olarak özelleştirilmiş kısa bir sınavla kimlik avı önleme becerilerinizi geliştirin. Başlamak için dilinizi değiştirin veya \"Sınavı başlat\" üzerine tıklayın.",
+        "start": "Sınavı başlat",
+        "public_message": "Kimlik avı sınavınıza hoş geldiniz. Başlamak için dilinizi değiştirin veya \"Sınavı başlat\" üzerine tıklayın.",
+        "learn_more": "Shira ile ilgili ayrıntılı bilgi alın"
+    },
+    "setup": {
+        "name": {
+            "title": "Bir ad ve e-posta adresi ekleyin",
+            "subtitle": "Kimlik avı sınavını daha gerçekçi hissettirmek için bir ad ve e-posta adresi istiyoruz. Bu bilgiler kaydedilmeyecek, sunucularımıza gönderilmeyecek veya başka kimseyle paylaşılmayacak.",
+            "recommendation": "Fazladan güvenlik sağlamak için sahte bir ad ve e-posta adresi kullanabilir veya rastgele oluşturabilirsiniz.",
+            "name": "Ad",
+            "email": "E-posta",
+            "random_button": "Rastgele bir ad ve e-posta adresi oluştur",
+            "next_button": "İleri",
+            "footer_title": "Sınav kurulumu"
+        },
+        "apps": {
+            "title": "Hangi uygulamaları kullanıyorsunuz?",
+            "select": "En az 1 tane seçin",
+            "footer_title": "Sınav kurulumu",
+            "back_button": "Geri",
+            "next_button": "İleri"
+        },
+        "fields_of_work": {
+            "title": "Hangi alanlar sizinle ilgili?",
+            "select": "En fazla 3 tane seçin",
+            "footer_title": "Sınav kurulumu",
+            "back_button": "Geri",
+            "next_button": "Sınavı başlat",
+            "items": {
+                "human-rights": "İnsan hakları",
+                "journalism-and-media": "Gazetecilik ve medya",
+                "human-resources": "İnsan kaynakları",
+                "education": "Akademi",
+                "marketing": "Pazarlama",
+                "healthcare": "Sağlık hizmetleri",
+                "general": "Genel",
+                "activist": "Aktivist"
+            }
+        }
+    },
+    "quiz": {
+        "note": {
+            "title": "Not"
+        },
+        "how_it_works": {
+            "title": "Nasıl çalışır",
+            "question_count": "Bu sınavda {{count}} soru bulunuyor.",
+            "explanation_1": "Bu sınavda 10 soru bulunuyor.",
+            "explanation_2": "Her soru için seçeneklerden birini seçin:",
+            "explanation_3": "Emin değilseniz, \"Bilmiyorum\" seçeneğini seçebilirsiniz.",
+            "footer_title": "Sınav girişi",
+            "next": "Tamam",
+            "disclaimer": "Shira, kullanımınız ile ilgili sınırlı veriler toplar.",
+            "learn_more": "Ayrıntılı bilgi alın"
+        },
+        "data_collection": {
+            "title": "Veri toplama",
+            "understand": "Anladım",
+            "learn_more": "Ayrıntılı bilgi alın",
+            "intro": "Bu sınava girdiğinizde, Shira yalnızca şunları izler:",
+            "1_date_time": "1. Sınava girdiğiniz tarih ve saat",
+            "2_results": "2. Sonuçlar:",
+            "total_quiz_score": "A. Toplam sınav puanınız",
+            "your_score": "B. Her soru için puanınız",
+            "percentage_of_learners": "C. Bu sınavı tamamlayan öğrencilerin yüzdesi",
+            "only_datetime": "Bu sınava girdiğinizde, Shira yalnızca sınava girdiğiniz tarih ve saati izler."
+        },
+        "answers": {
+            "options": {
+                "unsure": "Bilmiyorum",
+                "legitimate": "Gerçek görünüyor",
+                "phising": "Kimlik avı gibi görünüyor"
+            },
+            "results": {
+                "unsure": "“Bilmiyorum”",
+                "correct": "Harika!",
+                "incorrect": "Yanlış",
+                "next_button": "İleri",
+                "back_button": "Geri",
+                "next_question": "Sonraki soru",
+                "see_why": "Neden olduğunu görün",
+                "bottom-bar_looks-legit": "Bu ileti bir kimlik avı girişimi gibi görünmüyor.",
+                "bottom-bar_looks-like-phishing": "Bazı bileşenler, bu iletinin bir kimlik avı girişimi olabileceğini gösteriyor."
+            }
+        },
+        "exit": {
+            "title": "Sınavdan çıkılsın mı?",
+            "action_description": "Sınavdan çık",
+            "description": "Sınavdan çıkmak istediğinize emin misiniz? İlerlemeniz kaydedilmeyecek.",
+            "cancel": "İptal"
+        }
+    },
+    "feedback": {
+        "title": "Gelişmemize yardım edin",
+        "subtitle": "Sınav sonuçlarından önce son bir şey: Gelecekteki kullanıcılar için gelişmemize yardımcı olmak için ne düşündüğünüzü bize iletin.",
+        "box": {
+            "question_1": {
+                "title": "1. Shira kullanmak ne kadar kolay?",
+                "very_complicated": "Çok karmaşık",
+                "complicated": "Karmaşık",
+                "easy": "Kolay",
+                "very_easy": "Çok kolay"
+            },
+            "question_2": {
+                "title": "2. Arkadaşlarınıza veya iş arkadaşlarınıza Shira kullanmalarını önerme olasılığınız nedir?",
+                "not_likely": "Düşük",
+                "somewhat_likely": "Belki",
+                "likely": "Olabilir",
+                "very_likely": "Yüksek"
+            },
+            "question_3": {
+                "title": "3. Shira uygulamasını nasıl geliştirebiliriz?",
+                "input_placeholder": "Geri bildiriminizi buraya yazın"
+            },
+            "bottom_text": "Geri bildiriminiz \"sonuçları görüntüle\" üzerine tıkladığınızda gönderilir"
+        },
+        "footer_title": "Neredeyse bitirdiniz! Sınav sonuçlarınızı ve önerilen sonraki adımları görmek için ilerleyin.",
+        "next_button": "Sonuçları görüntüle"
+    },
+    "completed": {
+        "title": "Sınav tamamlandı",
+        "subtitle": "Becerilerinizi güçlendirmeyi sürdürmek ve kimlik avından daha iyi kaçınmak için yeni bir sınava katılın veya aşağıdaki bazı önerilere göz atın.",
+        "back_button": "Girişe dön",
+        "next_button": "Yeni sınav",
+        "heavy_subtitle_1": "Yanıtladığınız ",
+        "heavy_subtitle_2": "{{correctQuestions}} / {{questions}} ",
+        "heavy_subtitle_3": "soru doğru.",
+        "assessment_subtitle": "Sınavı tamamladınız.",
+        "greeting_title": "Shira kullandığınız için teşekkürler!"
+    },
+    "about": {
+        "title": "Hakkında",
+        "subtitle": "Shira, kullanıcıların e-posta ve iletişim uygulamalarına yönelik kimlik avı saldırılarını belirlemek ve engellemek için gereken becerileri geliştirmelerine yardımcı olur.",
+        "why_shira": {
+            "title": "Neden Shira?",
+            "option_1": {
+                "title": "1. Kullanılması kolay",
+                "description": "Shira, kimlik avı saldırıları riski en yüksek olan topluluklar, özellikle de teknoloji okuryazarlığı sınırlı olan kullanıcılar düşünülerek oluşturuldu."
+            },
+            "option_2": {
+                "title": "2. Özelleştirilebilir ",
+                "description": "Kimlik avı iletilerinin olabildiğince gerçekçi görünmesini sağlamaya, internet kullanıcılarının günlük yaşamlarında gerçekte karşılaştıkları şeyleri ve karşılaşabilecekleri kimlik avı saldırılarını benzetmeye çalışıyoruz."
+            },
+            "option_3": {
+                "title": "3. Gizlilik dostu",
+                "description": "Shira uygulamasını ziyaret eden veya sınavlara giren kullanıcılar ile ilgili herhangi bir veri toplamıyoruz, kaydetmiyoruz veya paylaşmıyoruz. Ayrıntılı bilgi almak için gizlilik ilkemize ve bağımsız bir güvenlik firması tarafından gerçekleştirilen yakın tarihli bir güvenlik denetimine bakabilirsiniz."
+            },
+            "privacy_policy_cta": "Gizlilik ilkesi",
+            "security_audit_cta": "Güvenlik denetimi"
+        },
+        "created_by": {
+            "title": "Shira kimler tarafından geliştiriliyor?",
+            "website_cta": "Horizontal ile ilgili bilgi alın",
+            "description": {
+                "section1": "Shira, dijital güvenlik ve araç geliştirme yoluyla ön saftaki savunucuları, aktivistleri ve gazetecileri destekleyen kar amacı gütmeyen bir kuruluş olan Horizontal tarafından geliştirilen bir projedir.",
+                "section2": "Tüm Horizontal araçları gibi Shira da ücretsiz ve açık kaynaklıdır. Shira uygulamasını geliştirmemize yardım edebilirsiniz",
+                "donation_link": "Buradan bir bağış yapın.",
+                "section3": "Shira çevirisine katkıda bulunmak için contact@wearehorizontal.org adresinden bize bir e-posta gönderin."
+            }
+        },
+        "footer_title": "İletişim",
+        "footer_description": "Bir özellik isteğiniz veya bir hata bildiriminiz mi var? Ya da yalnızca bizimle bağlantı kurmak mı istiyorsunuz? contact@wearehorizontal.org adresinden bize bir e-posta gönderin",
+        "bring_shira_button": "Kuruluşunuzda Shira kullanın",
+        "background": {
+            "title": "Arka plan",
+            "subtitle": "Kimlik avı, her yerdeki internet kullanıcıları için büyük bir güvenlik tehdididir.",
+            "section1": "Çoğu zaman, güvenilir kuruluşlardan, şirketlerden ve bireylerden geldiğini iddia eden e-postalar ve iletiler aslında kullanıcıları kandırarak, önemli bilgileri (banka hesap bilgileri ve parolalar gibi) paylaşmaya veya kötü amaçlı yazılımları yükletmeye çalışır.",
+            "section3": "Bu tehdit çok yaygın ve endişe verici olmasına rağmen - özellikle marjinal topluluklar için gerçek hayattaki sonuçlarıyla - kimlik avı saldırılarını etkili bir şekilde yakalamak ve yenme becerileri geliştirmek için kullanımı kolay birkaç çözüm vardır.",
+            "section4": "Shira uygulamasını bu nedenle yarattık."
+        },
+        "advisors": {
+            "title": "Danışmanlar",
+            "subtitle": "Shira, dijital güvenlik ve siber güvenlik uzmanlarından oluşan bir danışma kurulu tarafından destekleniyor:",
+            "person1": {
+                "name": "Amir Rashidi",
+                "job": "Dijital Haklar ve Güvenlik Direktörü, Miaan"
+            },
+            "person2": {
+                "name": "Cheekay Cinco",
+                "job": "Dijital Güvenlik Eğitmeni ve Kolaylaştırıcısı"
+            },
+            "person3": {
+                "name": "Esther Onfroy",
+                "job": "Kurucu Ortak, Defensive Lab Agency"
+            },
+            "person4": {
+                "name": "Happy Ayomirwoth Ongi",
+                "job": "Dijital güvenlik Danışmanı ve Kolaylaştırıcısı"
+            },
+            "person5": {
+                "name": "Harlo Holmes",
+                "job": "Baş Bilgi Güvenliği Sorumlusu ve Dijital Güvenlik Direktörü, Digital Security at Freedom of the Press Foundation"
+            },
+            "person6": {
+                "name": "Lobsang Gyatso",
+                "job": "Teknoloji Direktörü, Tibet Action Institute"
+            },
+            "person7": {
+                "name": "Mario Felaco",
+                "job": "İcra Direktörü, Conexo"
+            },
+            "person8": {
+                "name": "Mohammed Al-Maskati",
+                "job": "Güvenlik araştırmacısı"
+            },
+            "person9": {
+                "name": "Nick Carr",
+                "job": "Siber Suç İstihbaratı ve Düşman Ticareti, Microsoft"
+            },
+            "person10": {
+                "name": "Sadibou Sow",
+                "job": "Eğitim Teknolojileri Danışmanı"
+            },
+            "person11": {
+                "name": "Trinh Nguyen",
+                "job": "Bütünsel Güvenlik Eğitmeni, Article19"
+            }
+        },
+        "bring": {
+            "title": "Kuruluşunuzda Shira kullanın",
+            "section1": "Varsayılan olarak Shira, sınavları özelleştirmek ve her kullanıcıyla ilişkilendirmek için çeşitli seçenekler içerir (uygulamalar, çalışma alanları vb.). Ancak sınavları personelinize, iş ortaklarınıza veya üyelerinize daha da gerçekçi yapmak istiyorsanız, yardımcı olabiliriz: İşinize ve bağlamınıza göre özel sınavlar oluşturabilir, hatta aldığınız gerçek hayattaki kimlik avı saldırılarını kullanabilir ve kuruluşunuza eğitim verebiliriz.",
+            "section2": "Bu size ilginç geliyorsa veya sorularınız varsa, contact@wearehorizontal.org adresinden bizimle görüşün."
+        }
+    },
+    "learner_invitation": {
+        "learn_more": "Shira ile ilgili ayrıntılı bilgi alın",
+        "success_title": "Tamam!",
+        "error_title": "Bir sorun çıktı",
+        "success_joined_space": "Shira üzerinde {{spaceName}} alanına katıldınız.",
+        "success_hint": "Kuruluşunuz sizinle bir sınav paylaştığında, doğrudan gelen kutunuza bir e-posta daveti alacaksınız.",
+        "error_message": "Yeniden deneyin veya sizi davet eden kişi ile görüşün."
+    },
+    "navbar": {
+        "home": "Giriş",
+        "about": "Hakkında",
+        "menu": "Menü",
+        "features": "Özellikler",
+        "pricing": "Fiyatlar",
+        "take_a_quiz": "Bir sınava gir",
+        "learn": "Öğren",
+        "get_started": "Başlayalım"
+    },
+    "loading_messages": {
+        "loading": "Yükleniyor..."
+    },
+    "invalid_quiz": {
+        "title": "Ne yazık ki, bu sınav bağlantısı geçersiz.",
+        "description": "Yanlış adres kullanmış olabilirsiniz veya sınav yayınlanmamış ve artık kullanılamıyor",
+        "home_button": "Shira uygulamasına git"
+    },
+    "invalid_invitation": {
+        "title": "Ne yazık ki, bu davet bağlantısı geçersiz.",
+        "description": "Yanlış adres kullanmış olabilirsiniz veya davetin süresi dolmuş olabilir. Yeniden deneyin veya sizi davet eden kişi ile görüşün.",
+        "home_button": "Shira uygulamasına git"
+    }
+}
