@@ -106,7 +106,7 @@ services:
       QUIZ_DOMAIN: "${QUIZ_DOMAIN}"
       PUBLIC_URL: "${PUBLIC_URL}"
   library:
-    image: "horizontalorg/shira-library:main"
+    image: "horizontalorg/shira-library:${VERSION:-latest}"
     depends_on:
       db:
         condition: "service_healthy"
@@ -131,7 +131,7 @@ services:
       SUPERADMIN_URL: "${SUPERADMIN_URL}"
       SPACE_URL: "${SPACE_URL}"
   payments:
-    image: "horizontalorg/shira-payments:main"
+    image: "horizontalorg/shira-payments:${VERSION:-latest}"
     ports:
     - "127.0.0.1:3005:3000"
     networks:
