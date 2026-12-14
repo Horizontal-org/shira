@@ -1,9 +1,7 @@
-import { FunctionComponent, useState } from "react";
-import { Body1, Body1SemiBold, Body2Regular, Body3, Link1, Link2, Modal, ModalType, RenameIcon } from "@horizontal-org/shira-ui";
-import { Trans, useTranslation } from "react-i18next";
+import { FunctionComponent } from "react";
+import { Body1SemiBold, Body3, Link1, Modal, RenameIcon } from "@horizontal-org/shira-ui";
+import { useTranslation } from "react-i18next";
 import styled from "styled-components";
-import { GenericErrorModal } from "../ErrorModal";
-import { exportEntity } from "../../../fetch/quiz";
 import { MdMenuBook } from "react-icons/md";
 
 interface Props {
@@ -50,9 +48,9 @@ export const EntityCreationOptionsModal: FunctionComponent<Props> = ({
                 <Body1SemiBold>
                   {t(`modals.create_entity.${entityType}.template_title`)}
                 </Body1SemiBold>
-                <Body3>
+                <TemplateSubtitle>
                   {t(`modals.create_entity.${entityType}.template_subtitle`)}
-                </Body3>
+                </TemplateSubtitle>
               </TextContent>
             </CreationActionCard>
           )}
@@ -64,9 +62,9 @@ export const EntityCreationOptionsModal: FunctionComponent<Props> = ({
               <Body1SemiBold>
                 {t(`modals.create_entity.${entityType}.scratch_title`)}
               </Body1SemiBold>
-              <Body3>
+              <TemplateSubtitle>
                 {t(`modals.create_entity.${entityType}.scratch_subtitle`)}
-              </Body3>
+              </TemplateSubtitle>
             </TextContent>
           </CreationActionCard>
         </Actions>
@@ -87,6 +85,10 @@ const ModalContent = styled.div`
   display: flex;
   flex-direction: column;
   gap: 20px;
+`;
+
+const TemplateSubtitle = styled(Body3)`
+  color: ${props => props.theme.colors.dark.darkGrey};
 `;
 
 const ImportBox = styled.div`
