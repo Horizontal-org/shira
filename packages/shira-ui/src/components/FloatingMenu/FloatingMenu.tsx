@@ -1,5 +1,6 @@
 import { FunctionComponent, useEffect, useRef, useState, useLayoutEffect } from 'react';
-import { FiEdit2, FiTrash2 } from 'react-icons/fi';
+import { FiEdit2 } from 'react-icons/fi';
+import { IoMdTrash } from 'react-icons/io';
 import { styled } from 'styled-components';
 import { createPortal } from 'react-dom';
 import { CopyIcon } from '../Icons/CopyIcon';
@@ -162,7 +163,7 @@ export const FloatingMenu: FunctionComponent<FloatingMenuProps> = ({
           onDelete(e);
           onClose();
         }}>
-          <FiTrash2 size={16} />
+          <IoMdTrash size={18} />
           Delete
         </MenuButton>
       </MenuContent>

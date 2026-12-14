@@ -1,8 +1,7 @@
-import { FunctionComponent, useEffect, useRef, useState } from "react"
+import { FunctionComponent, RefObject, useEffect, useRef, useState } from "react"
 import styled from 'styled-components';
 import './styles.css'
 
-// import { usePopper } from 'react-popper';
 import { Explanation } from "../../../../domain/explanation";
 import { arrow, autoUpdate, flip, offset, shift, size, useFloating } from "@floating-ui/react";
 
@@ -10,20 +9,25 @@ interface Props {
   explanation: Explanation
   explanationNumber?: number
   showExplanations?: boolean
+  referenceRoot?: RefObject<HTMLElement>
 }
 
 const ExplanationTooltip: FunctionComponent<Props> = ({
   explanation,
   explanationNumber,
   showExplanations,
+  referenceRoot,
 }) => {
 
-  // const [popperElement, setPopperElement] = useState<HTMLDivElement | null>(null);
-  // const [arrowElement, setArrowElement] = useState<HTMLDivElement | null>(null);
   const arrowRef = useRef(null);
 
   const referenceElementRef = useRef<HTMLElement | null>(null);
   const [boundary, setBoundary] = useState<HTMLElement | null>(null);
+  const getReference = (index: string | number | undefined) =>
+    (referenceRoot?.current ?? document).querySelector(`[data-explanation="${index}"]`) as HTMLElement | null;
+
+  const getExplanations = () =>
+    (referenceRoot?.current ?? document).querySelectorAll('[data-explanation]') as NodeListOf<HTMLElement>;
 
   const getFooterHeight = () =>
     (document.querySelector('[data-quiz-footer]') as HTMLElement | null)?.getBoundingClientRect().height ?? 0;
@@ -37,15 +41,6 @@ const ExplanationTooltip: FunctionComponent<Props> = ({
       return text.startsWith('http://') || text.startsWith('https://') || text.startsWith('www.');
     }
   };
-
-  // const { styles, attributes, update } = usePopper(referenceElementRef.current, popperElement, {
-  //   modifiers: [
-  //     { name: 'flip', options: { fallbackPlacements: ['top', 'bottom'], padding: 100 } },
-  //     { name: 'arrow', options: { element: arrowElement } },
-  //     { name: 'offset', options: { offset: [0, 8] } },
-  //   ],
-  // });
-
 
   const { refs, floatingStyles, update, middlewareData, placement } = useFloating({
     placement: 'bottom',
@@ -74,30 +69,31 @@ const ExplanationTooltip: FunctionComponent<Props> = ({
   });
 
   useEffect(() => {
-    const referenceElement = document.querySelector(`[data-explanation="${explanation.index}"]`) as HTMLElement;
+    const referenceElement = getReference(explanation.index);
     referenceElementRef.current = referenceElement;
     refs.setReference(referenceElement);
     const phoneBoundary = referenceElement?.closest('[data-explanation-boundary]');
     setBoundary(phoneBoundary instanceof HTMLElement ? phoneBoundary : null);
-  }, [explanation.index]);
+  }, [explanation.index, referenceRoot]);
 
   useEffect(() => {
-    const referenceElement = document.querySelector(`[data-explanation="${explanation.index}"]`) as HTMLElement;
+    const referenceElement = getReference(explanation.index);
 
     if (showExplanations && parseInt(explanation.index) === explanationNumber) {
       referenceElement?.scrollIntoView?.({ behavior: 'smooth' })
     }
-  }, [explanationNumber, showExplanations, explanation.index])
+  }, [explanationNumber, showExplanations, explanation.index, referenceRoot])
 
   useEffect(() => {
-    const references = document.querySelectorAll(`[data-explanation="${explanationNumber}"]`) as NodeListOf<HTMLElement>
-    const explanations = document.querySelectorAll(`[data-explanation]`) as NodeListOf<HTMLElement>
+    const references = (referenceRoot?.current ?? document).querySelectorAll(`[data-explanation="${explanationNumber}"]`) as NodeListOf<HTMLElement>
+    const explanations = getExplanations()
     let parentDiv: HTMLElement | null = null
 
     // here we should remove the background color from all the explanations
     explanations.forEach(e => {
       e.style.zIndex = '0'
-      e.style.background = 'transparent';
+      e.style.background = "transparent"
+
       parentDiv = e.parentElement as HTMLElement;
       if (parentDiv) {
         parentDiv.style.zIndex = '0';
@@ -109,8 +105,8 @@ const ExplanationTooltip: FunctionComponent<Props> = ({
       if (reference && showExplanations) {
         parentDiv = reference.parentElement as HTMLElement;
         reference.style.zIndex = '4';
-        reference.style.background = 'white';
-        reference.style.position = 'relative'
+        reference.style.position = 'relative';
+        reference.style.background = "white"
 
         if (parentDiv) {
           parentDiv.style.zIndex = '4';
@@ -120,7 +116,7 @@ const ExplanationTooltip: FunctionComponent<Props> = ({
 
     // recheck ref position since images take a second to load
     update && update()
-  }, [explanationNumber, showExplanations])
+  }, [explanationNumber, showExplanations, referenceRoot, update])
 
   return (
     <Wrapper
@@ -145,7 +141,7 @@ const ExplanationTooltip: FunctionComponent<Props> = ({
   )
 }
 
-const Wrapper = styled('div') <{ hide: boolean }>`  
+const Wrapper = styled('div') <{ hide: boolean }>`
   ${props => props.hide && `
     visibility: hidden;
     > #arrow::before {
@@ -154,7 +150,6 @@ const Wrapper = styled('div') <{ hide: boolean }>`
   `}
 `
 
-// font-size: 14px;
 const TooltipContent = styled.div<{ isUrl: boolean }>`
   line-height: 1.4;
   
