@@ -211,6 +211,7 @@ const HoveredIconNameWrapper = styled.div`
  display: flex;
  align-items: center;
  gap: 3px;
+ direction: ltr;
 `
 
 // needs to be hidden 
@@ -233,6 +234,7 @@ const Preview = styled.div`
 
 const Name = styled.div`
   display: flex;
+  direction: ltr;
   padding: 8px 0 0 4px;
   border: 1px solid #F0F0F0;  
   align-items: center;

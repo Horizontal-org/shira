@@ -20,7 +20,7 @@ jobs:
         username: "${{ secrets.ALPHA_USERNAME }}"
         key: "${{ secrets.ALPHA_KEY }}"
         port: "${{ secrets.ALPHA_PORT }}"
-        script: "/home/shira/deploy.sh"
+        script: "/home/${{ secrets.ALPHA_USERNAME }}/repo/deploy.sh"
     - uses: "mattermost/action-mattermost-notify@master"
       if: "success()"
       with:

@@ -2,7 +2,8 @@ import type { Meta, StoryObj } from '@storybook/react';
 import { Card } from './Card';
 import { styled } from 'styled-components';
 import { Body4 } from '../Typography';
-import { FiEye, FiTrash2 } from 'react-icons/fi';
+import { FiEye } from 'react-icons/fi';
+import { IoMdTrash } from 'react-icons/io';
 
 const meta = {
   title: 'Components/Card',
@@ -53,7 +54,7 @@ export const WithMenu: Story = {
     ...Default.args,
     menuItems: [
       { text: 'View', onClick: () => console.log('View'), icon: <FiEye />, size: 18 },
-      { text: 'Delete', onClick: () => console.log('Delete'), icon: <FiTrash2 size={20} /> },
+      { text: 'Delete', onClick: () => console.log('Delete'), icon: <IoMdTrash size={20} /> },
     ],
   }
 };

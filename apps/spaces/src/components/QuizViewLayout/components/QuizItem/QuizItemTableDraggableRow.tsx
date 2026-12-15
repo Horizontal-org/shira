@@ -2,7 +2,8 @@ import { FunctionComponent, memo } from "react";
 import { flexRender, Row } from "@tanstack/react-table";
 import { useSortable } from "@dnd-kit/sortable";
 import { CSS } from "@dnd-kit/utilities";
-import { FiTrash2, FiUpload } from "react-icons/fi";
+import { FiUpload } from "react-icons/fi";
+import { IoMdTrash } from "react-icons/io";
 import { defaultTheme, ExportIcon, Td as SharedTd, Tr as SharedTr, styled } from "@horizontal-org/shira-ui";
 import { QuizViewItem } from "../../../../store/slices/quiz";
 import { BaseActionsMenu } from "../Question/BaseActionsMenu";
@@ -106,7 +107,7 @@ const QuizItemTableDraggableRowComponent: FunctionComponent<Props> = ({
                     },
                     {
                       text: deleteTooltip,
-                      icon: <FiTrash2 color={defaultTheme.colors.dark.darkGrey} />,
+                      icon: <IoMdTrash color={defaultTheme.colors.dark.darkGrey} size={18} />,
                       onClick: () => onDeleteNote(item.entityId.toString()),
                     },
                   ]}
@@ -141,7 +142,7 @@ const QuizItemTableDraggableRowComponent: FunctionComponent<Props> = ({
                   },
                   {
                     text: deleteTooltip,
-                    icon: <FiTrash2 color={defaultTheme.colors.dark.darkGrey} />,
+                    icon: <IoMdTrash color={defaultTheme.colors.dark.darkGrey} size={18} />,
                     onClick: () => onDeleteQuestion(questionId),
                   },
                 ]}
