@@ -65,13 +65,13 @@ const StyledTextArea = styled.textarea`
   box-sizing: border-box;
   resize: none;
   overflow-y: hidden;
-  border: none;
+  border: 2px solid transparent;
   width: 100%;
-  
+  padding: 16px 16px 0;
+  background: transparent;
+  outline: none;
+
   &:focus {
-    border: 2px solid ${props => props.theme.colors.light.paleGrey};
-    padding: 16px;
     outline: none;
-    border-radius: 16px;
   }
 `
