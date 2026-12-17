@@ -17,9 +17,10 @@ export interface SidebarProps {
   selectedItemLabel?: string;
   onClose?: () => void;
   onCollapse: (collapsed: boolean) => void;
+  footerContent?: React.ReactNode;
 }
 
-export const Sidebar: React.FC<SidebarProps> = ({ menuItems, onClose, onCollapse, selectedItemLabel }) => {
+export const Sidebar: React.FC<SidebarProps> = ({ menuItems, onClose, onCollapse, selectedItemLabel, footerContent }) => {
   const [isCollapsed, setIsCollapsed] = useState(false);
 
   const isBottomMenuItem = (item: SidebarMenuItem) =>
@@ -62,6 +63,7 @@ export const Sidebar: React.FC<SidebarProps> = ({ menuItems, onClose, onCollapse
             </MainMenu>
 
             <BottomMenu>
+              {!isCollapsed && footerContent}
               {bottomMenuItems.map((item, index) => (
                 <MenuItem
                   key={index}

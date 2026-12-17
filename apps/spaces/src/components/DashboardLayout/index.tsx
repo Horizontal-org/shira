@@ -35,6 +35,7 @@ import { customMenuItems } from "../../utils/customMenuItems";
 import { DisplayNameModal } from "../modals/DisplayNameModal";
 import { useTemplateSubmission } from "../../hooks/useTemplateSubmission";
 import { ExportEntityModal } from "../modals/ExportEntityModal";
+import { PlanUpgradeSidebar } from "../PlanUpgradeSidebar";
 
 interface Props { }
 
@@ -298,6 +299,7 @@ export const DashboardLayout: FunctionComponent<Props> = () => {
         menuItems={menuItems}
         onCollapse={handleCollapse}
         selectedItemLabel={menuItems.find(m => m.path === '/dashboard').label}
+        footerContent={<PlanUpgradeSidebar />}
       />
 
       <MainContent $isCollapsed={isCollapsed}>

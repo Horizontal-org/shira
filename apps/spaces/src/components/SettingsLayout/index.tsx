@@ -18,6 +18,7 @@ import { TabContainer } from "./components/TabContainer";
 import { MobileResponsivenessBanner } from "../MobileResponsivenessBanner";
 import { customMenuItems } from "../../utils/customMenuItems";
 import { UpdateResultsEnabledModal } from "../modals/UpdateResultsEnabledModal";
+import { PlanUpgradeSidebar } from "../PlanUpgradeSidebar";
 
 interface Props { }
 
@@ -109,6 +110,7 @@ export const SettingsLayout: FunctionComponent<Props> = () => {
       <Sidebar
         menuItems={menuItems}
         onCollapse={handleCollapse}
+        footerContent={<PlanUpgradeSidebar />}
         selectedItemLabel={menuItems.find(m => m.path === '/settings')?.label ?? ''}
       />
 

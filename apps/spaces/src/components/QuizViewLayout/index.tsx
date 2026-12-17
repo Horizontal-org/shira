@@ -1,5 +1,6 @@
 import { FunctionComponent, useEffect, useMemo, useState } from "react";
 import { useNavigate, useParams } from "react-router-dom";
+import { PlanUpgradeSidebar } from "../PlanUpgradeSidebar";
 import {
   Sidebar,
   styled,
@@ -229,6 +230,7 @@ export const QuizViewLayout: FunctionComponent<Props> = () => {
       <Sidebar
         menuItems={menuItems}
         onCollapse={handleCollapse}
+        footerContent={<PlanUpgradeSidebar />}
         selectedItemLabel={menuItems.find(m => m.path === '/dashboard').label}
       />
 
