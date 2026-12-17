@@ -1,4 +1,4 @@
-import { FunctionComponent, useState } from "react";
+import { FunctionComponent, useRef, useState } from "react";
 import { Body1, Button, defaultTheme, styled } from "@horizontal-org/shira-ui";
 import { useTranslation } from "react-i18next";
 import { shallow } from "zustand/shallow";
@@ -8,7 +8,13 @@ import { ViewPlansModal } from "../modals/ViewPlansModal";
 export const PlanUpgradeSidebar: FunctionComponent = () => {
   const { t } = useTranslation();
   const [isViewPlansModalOpen, setIsViewPlansModalOpen] = useState(false);
+  const upgradeButtonRef = useRef<HTMLButtonElement>(null);
   const subscription = useStore((state) => state.subscription, shallow);
+
+  const closePlansModal = () => {
+    setIsViewPlansModalOpen(false);
+    upgradeButtonRef.current?.blur();
+  };
 
   if (subscription?.type?.toLowerCase().trim() !== "starter") return null;
 
@@ -18,6 +24,7 @@ export const PlanUpgradeSidebar: FunctionComponent = () => {
         <Message>{t("dashboard.upgrade_message")}</Message>
         <UpgradeButton
           id="upgrade-to-pro-button"
+        ref={upgradeButtonRef}
           text={t("dashboard.upgrade")}
           color={defaultTheme.colors.green7}
           size="sm"
@@ -26,7 +33,7 @@ export const PlanUpgradeSidebar: FunctionComponent = () => {
       </Card>
       <ViewPlansModal
         isModalOpen={isViewPlansModalOpen}
-        onClose={() => setIsViewPlansModalOpen(false)}
+        onClose={closePlansModal}
         organizationId={subscription?.organizationId}
       />
     </>
