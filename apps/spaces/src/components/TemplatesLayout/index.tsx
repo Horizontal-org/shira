@@ -23,6 +23,7 @@ import { MobileResponsivenessBanner } from "../MobileResponsivenessBanner";
 import { customMenuItems } from "../../utils/customMenuItems";
 import { usePublicLibrary } from "../../hooks/usePublicLibrary";
 import { FiUpload } from "react-icons/fi";
+import { PlanUpgradeSidebar } from "../PlanUpgradeSidebar";
 
 interface Props { }
 
@@ -56,6 +57,7 @@ export const TemplatesLayout: FunctionComponent<Props> = () => {
         menuItems={menuItems}
         onCollapse={handleCollapse}
         selectedItemLabel={menuItems.find((m) => m.path === "/template-library").label}
+        footerContent={<PlanUpgradeSidebar />}
       />
 
       <LayoutMainContent $isCollapsed={isCollapsed}>
