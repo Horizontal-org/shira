@@ -8,236 +8,239 @@
         "ru": "Rusça"
     },
     "sidebar": {
-        "quizzes": "",
-        "learners": "",
-        "templates": "",
-        "support": "",
-        "settings": "",
-        "logout": ""
+        "quizzes": "Sınavlar",
+        "learners": "Öğrenenler",
+        "templates": "Kalıplar",
+        "support": "Destek",
+        "settings": "Ayarlar",
+        "logout": "Oturumu kapat"
     },
     "banner": {
-        "label": "",
-        "message": ""
+        "label": "NOT",
+        "message": "Shira alanları henüz daha küçük ekranlarda kullanılamıyor. Daha iyi bir deneyim için lütfen alanlara 800 pikselden daha geniş bir ekran ile erişin."
     },
     "login": {
-        "title": "",
-        "subtitle": "",
-        "email_placeholder": "",
-        "password_placeholder": "",
-        "reset_password": "",
-        "login_header_button": "",
-        "loading_button": "",
-        "error_message": ""
+        "title": "Oturum aç",
+        "subtitle": "Özel Shira alanınıza erişmek için oturum açın.",
+        "email_placeholder": "E-posta",
+        "password_placeholder": "Parola",
+        "reset_password": "Parolamı unuttum",
+        "login_header_button": "Oturum aç",
+        "loading_button": "Oturum açılıyor...",
+        "error_message": "Hata: E-posta adresiniz veya parolanız yanlış.",
+        "session_expired_title": "Oturumunuz kapatıldı",
+        "session_expired_description": "Oturumunuz süresi dolduğu için otomatik olarak kapatıldı. İlerlemek için yeniden oturum açın.",
+        "session_expired_action": "Tamam"
     },
     "reset_password": {
-        "title": "",
-        "subtitle": "",
-        "email_placeholder": "",
-        "send_button": "",
-        "success_title": "",
-        "success_description": "",
-        "success_info": "",
-        "create_title": "",
-        "create_subtitle": "",
-        "new_password_placeholder": "",
-        "confirm_password_placeholder": "",
-        "reset_button": "",
-        "expired_title": "",
-        "expired_description": "",
+        "title": "Parolayı sıfırla",
+        "subtitle": "Shira hesabınızın e-posta adresini yazın. Parola sıfırlama yönergesinin bulunduğu bir e-posta alacaksınız.",
+        "email_placeholder": "E-posta (zorunlu)",
+        "send_button": "Sıfırlama e-postasını gönder",
+        "success_title": "E-posta kutunuza bakın",
+        "success_description": "E-posta adresinize bir parola sıfırlama e-postası gönderdik.",
+        "success_info": "Bir e-posta almadınız mı? Yazdığınız e-posta adresinin doğru olduğundan emin olun, istenmeyen klasörünüze bakın veya <0>{{contact_email}}</0> adresinden bize yazın",
+        "create_title": "Yeni parola oluştur",
+        "create_subtitle": "Parolanız en az 8 karakter uzunluğunda olmalıdır.",
+        "new_password_placeholder": "Yeni parola (zorunlu)",
+        "confirm_password_placeholder": "Yeni parola onayı (zorunlu)",
+        "reset_button": "Parolayı sıfırla",
+        "expired_title": "Ne yazık ki bir sorun çıktı",
+        "expired_description": "Açtığınız bağlantı geçersiz veya süresi dolmuş. Lütfen kuruluşunuz ile görüşün veya destek almak için contact@wearehorizontal.org adresine e-posta gönderin.",
         "validation": {
-            "email_required": "",
-            "invalid_email": "",
-            "password_required": "",
-            "password_min_length": "",
-            "confirm_password_required": "",
-            "passwords_mismatch": "",
-            "incorrect_password": ""
+            "email_required": "E-posta adresinin yazılması zorunludur",
+            "invalid_email": "Geçerli bir e-posta adresi yazın",
+            "password_required": "Parolanın yazılması zorunludur",
+            "password_min_length": "Parola en az 8 karakter uzunluğunda olmalıdır",
+            "confirm_password_required": "Lütfen parolanızı onaylayın",
+            "passwords_mismatch": "Parola ile onayı aynı değil",
+            "incorrect_password": "Parola yanlış."
         },
-        "reset_success_title": "",
-        "reset_success_description": ""
+        "reset_success_title": "Parola güncelendi",
+        "reset_success_description": "Şimdi yeni parolanız ile oturum açabilirsiniz."
     },
     "confirm_email_update": {
-        "success_title": "",
-        "success_description": ""
+        "success_title": "E-posta adresi güncellendi",
+        "success_description": "E-posta adresiniz doğrulandı. Artık yeni e-posta adresinizle oturum açabilirsiniz."
     },
     "dashboard": {
-        "title": "",
-        "subtitle": "",
-        "create_quiz_button": "",
-        "use_a_quiz_template_button": "",
-        "empty_state": "",
-        "create_limit_reached": ""
+        "title": "Sınavlar",
+        "subtitle": "Sınav oluşturma, yayınlama, yayından kaldırma ve silme gibi işlemler ile sınavlarınızı buradan yönetin.",
+        "create_quiz_button": "Yeni sınav oluştur",
+        "use_a_quiz_template_button": "Bir sınav kalıbı kullan",
+        "empty_state": "Henüz bir sınavınız yok. Başlamak için \"Yeni sınav oluştur\" düğmesine tıklayın.",
+        "create_limit_reached": "Daha fazla sınav oluşturmak için tarifenizi yükseltin."
     },
     "learners": {
-        "title": "",
-        "subtitle": "",
-        "empty_state": "",
-        "sub_required": "",
+        "title": "Öğrenenler",
+        "subtitle": "Oluşturduğunuz özel sınavlara kimlerin girebileceğini yönetin.",
+        "empty_state": "Alanınızda henüz kayıtlı bir öğrenen yok. Başlamak için yeni bir öğrenen davet edin.",
+        "sub_required": "Bu özellik geçerli tarifeniz içinde bulunmuyor. <0>Tarifeleri görüntüle</0>",
         "table": {
-            "learner": "",
-            "registration": "",
-            "quiz_status": "",
-            "invited_at": "",
-            "invited_tag": "",
-            "registered_tag": "",
-            "submitted_tag": "",
-            "not_submitted_tag": ""
+            "learner": "Öğrenen",
+            "registration": "Kayıt",
+            "quiz_status": "Sınav durumu",
+            "invited_at": "Davet edilme tarihi",
+            "invited_tag": "Davet edildi",
+            "registered_tag": "Kaydoldu",
+            "submitted_tag": "Gönderildi",
+            "not_submitted_tag": "Gönderilmedi"
         },
         "assign_dialog": {
-            "registered_title": "",
-            "registered_description": "",
-            "registered_description_2": "",
-            "assign_button": "",
-            "assign_title": "",
-            "no_learners": "",
-            "all_learners_registered": "",
-            "disabled_tooltip": ""
+            "registered_title": "Kayıtlı öğrenenler",
+            "registered_description": "Bu sınavın atanacağı bir veya birkaç öğrenen seçin.",
+            "registered_description_2": "Aşağıdaki listede yalnızca kayıt işlemini tamamlayan Öğrenenler görüntüleniyor. <0>Öğrenenler bölümünden</0> kayıtlı öğrenenleri yönetebilir ve yenilerini davet edebilir veya <1>buradan</1> onlarla ilgili bilgi edinebilirsiniz.",
+            "assign_button": "Öğrenenlere ata",
+            "assign_title": "\"{{quiz_title}}\" sınavını öğrenenlere ata",
+            "no_learners": "Alanınızda herhangi bir kayıtlı öğrenen yok.",
+            "all_learners_registered": "Bu sınav kayıtlı tüm öğrenenlere zaten atanmış.",
+            "disabled_tooltip": "Bu sınavı öğrenenlere atamak için en az 1 soru oluşturun."
         }
     },
     "quizzes": {
         "filter": {
-            "all_quizzes": "",
-            "published": "",
-            "unpublished": ""
+            "all_quizzes": "Tüm sınavlar",
+            "published": "Yayınlanmış",
+            "unpublished": "Yayınlanmamış"
         },
-        "last_modified": "",
-        "publish_toggle": "",
+        "last_modified": "Son değiştirilme: {{date}}",
+        "publish_toggle": "Yayınlanmış",
         "actions": {
-            "edit": "",
-            "duplicate": ""
+            "edit": "Düzenle",
+            "duplicate": "Çoğalt"
         }
     },
     "quiz": {
-        "public_subtitle": "",
-        "private_subtitle": "",
+        "public_subtitle": "Sınav soruları oluşturun, sınav bağlantınızı paylaşın ve sonuçları izleyin. Shira, internet bağlantınız olduğunda çalışmanızı otomatik olarak kaydeder.",
+        "private_subtitle": "Sınav soruları oluşturun, öğrenenleri yönetin ve sonuçları izleyin. Shira, internet bağlantınız olduğunda çalışmanızı otomatik olarak kaydeder.",
         "publish_toggle": {
-            "published": "",
-            "unpublished": "",
-            "disabled_tooltip": ""
+            "published": "Yayınlanmış",
+            "unpublished": "Yayınlanmamış",
+            "disabled_tooltip": "Sınavınızı yayınlamak için en az 1 soru oluşturun."
         },
         "actions": {
-            "rename": "",
-            "duplicate": "",
-            "copy_link": "",
-            "submit_as_template": "",
-            "submit_as_template_disabled_tooltip": "",
-            "copy_link_disabled_tooltip": "",
-            "delete": ""
+            "rename": "Yeniden adlandır",
+            "duplicate": "Çoğalt",
+            "copy_link": "Sınav bağlantısını kopyala",
+            "submit_as_template": "Kalıp olarak gönder",
+            "submit_as_template_disabled_tooltip": "Sınavınızı kalıp olarak göndermek için en az 1 soru oluşturun.",
+            "copy_link_disabled_tooltip": "Sınav bağlantınızı kopyalamak için en az 1 soru oluşturun.",
+            "delete": "Sil"
         },
         "tabs": {
-            "questions": "",
-            "results": "",
-            "learners": "",
-            "settings": ""
+            "questions": "Sorular",
+            "results": "Sonuçlar",
+            "learners": "Öğrenenler",
+            "settings": "Ayarlar"
         },
         "visibility": {
-            "public": "",
-            "private": ""
+            "public": "Herkese açık",
+            "private": "Özel"
         },
         "settings": {
-            "title": "",
+            "title": "Sınav kipi",
             "assessment": {
-                "title": "",
-                "description": ""
+                "title": "Değerlendirme kipi",
+                "description": "Öğrenenler, gerçek başarım düzeylerini ölçmek için kimlik avı algılama becerilerini geri bildirim veya açıklama yapmadan ölçebilir."
             },
             "learning": {
-                "title": "",
-                "description": ""
+                "title": "Öğrenme kipi",
+                "description": "Öğrenenler, kimlik avını farketme becerilerini geliştirmelerine yardımcı olmak için her yanıttan sonra anında geri bildirim ve açıklamalar alır."
             }
         }
     },
     "questions_tab": {
-        "create_question_button": "",
-        "create_note_button": "",
-        "use_library_question_button": "",
+        "create_question_button": "Soru oluştur",
+        "create_note_button": "Not oluştur",
+        "use_library_question_button": "Bir soru kalıbı kullan",
         "action_tooltips": {
-            "more_actions": "",
-            "edit": "",
-            "duplicate": "",
-            "submit_as_template": "",
-            "export": "",
-            "delete": ""
+            "more_actions": "Diğer işlemler",
+            "edit": "Düzenle",
+            "duplicate": "Çoğalt",
+            "submit_as_template": "Kalıp olarak gönder",
+            "export": "Soruyu dışa aktar",
+            "delete": "Sil"
         },
         "columns": {
             "type": {
-                "note": ""
+                "note": "Not"
             }
         }
     },
     "no_questions": {
-        "subtitle": ""
+        "subtitle": "Henüz bir sorunuz yok. Kendi sorunuzu oluşturun veya Shira kitaplığından bir soru ekleyin."
     },
     "learner_quiz_tab": {
         "empty_state": {
-            "description": ""
+            "description": "Bu sınavda henüz bir öğrenen yok. Başlamak için \"Öğrenenlere ata\" düğmesine tıklayın."
         },
         "table": {
-            "description": ""
+            "description": "Bunlar, bu sınava atanmış öğrenenlerdir."
         }
     },
     "create_note": {
-        "header_title": "",
-        "edit_header_title": "",
-        "header_required_tooltip": "",
-        "header_character_limit_tooltip": "",
+        "header_title": "Yeni bir not oluştur",
+        "edit_header_title": "Notu düzenle",
+        "header_required_tooltip": "Doldurulması zorunlu alanlar boş bırakılamaz",
+        "header_character_limit_tooltip": "Bir ya da birkaç alan karakter sayısı sınırını aşıyor.",
         "breadcrumbs": {
-            "content": "",
-            "preview": ""
+            "content": "Not içeriği",
+            "preview": "Ön izleme"
         },
         "note_info": {
             "note_name": {
-                "title": "",
-                "subtitle": "",
-                "placeholder": ""
+                "title": "Not adı",
+                "subtitle": "Bu notun ne ile ilgili olduğunu anımsatan bu adı yalnızca siz görebilirsiniz",
+                "placeholder": "Not adı"
             },
             "note_content": {
-                "title": "",
-                "subtitle": "",
+                "title": "Not içeriği",
+                "subtitle": "Görüntülenecek notu yazın. Notlar sorulardan önce, sonra veya sorular arasında görüntülenir. Daha fazla bağlam ve bilgi sunmak için yazı, bağlantı ve görsel içerebilir.",
                 "placeholder": ""
             }
         },
         "preview": {
-            "subtitle": ""
+            "subtitle": "Notunuz öğrenenlere böyle görünecek."
         }
     },
     "create_question": {
         "html_editor": {
-            "title": "",
-            "fix_errors": "",
-            "explanation_tooltip": "",
+            "title": "HTML kaynağı",
+            "fix_errors": "İlerlemeden önce HTML hatalarını düzeltin.",
+            "explanation_tooltip": "Bir açıklama eklemek için yazıyı seçin veya imleci bir HTML kod imine getirin.",
             "errors": {
-                "syntax": ""
+                "syntax": "Vurgulanan konumun yakınındaki HTML kodunu kontrol edin"
             }
         },
-        "header_title": "",
-        "header_required_tooltip": "",
-        "header_character_limit_tooltip": "",
+        "header_title": "Yeni bir soru oluştur",
+        "header_required_tooltip": "Doldurulması zorunlu alanlar boş bırakılamaz",
+        "header_character_limit_tooltip": "Bir ya da birkaç alan karakter sayısı sınırını aşıyor.",
         "tabs": {
             "question_info": {
-                "tab_title": "",
+                "tab_title": "Soru bilgileri",
                 "question_name": {
-                    "title": "",
-                    "subtitle": "",
-                    "question_name_placeholder": ""
+                    "title": "Soru adı",
+                    "subtitle": "Bu adı, bu sorunun neyle ilgili olduğunu anımsamak için yalnızca siz görebileceksiniz",
+                    "question_name_placeholder": "Soru adı"
                 },
                 "phishing": {
-                    "title": "",
-                    "yes": "",
-                    "no": ""
+                    "title": "Kimlik avı girişimi mi?",
+                    "yes": "Evet",
+                    "no": "Hayır"
                 },
                 "apps": {
-                    "title": ""
+                    "title": "Seçilmiş uygulama"
                 },
                 "editor": {
-                    "title": "",
-                    "simple": "",
-                    "advanced": ""
+                    "title": "Düzenleyici",
+                    "simple": "Basit düzenleyici",
+                    "advanced": "Gelişmiş HTML düzenleyici"
                 }
             },
             "content": {
-                "tab_title": "",
-                "phishing": "",
-                "legitimate": "",
+                "tab_title": "İçerik",
+                "phishing": "Bir kimlik avı iletisi yazıyorsunuz",
+                "legitimate": "Normal bir ileti yazıyorsunuz",
                 "message": "",
                 "message2": "",
                 "message3": "",
