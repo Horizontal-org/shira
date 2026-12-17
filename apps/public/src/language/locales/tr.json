@@ -5,7 +5,10 @@
         "fr": "Fransızca",
         "cn": "Çince (Basitleştirilmiş)",
         "ar": "Arapça",
-        "ru": "Rusça"
+        "ru": "Rusça",
+        "id": "Endonezce",
+        "sw": "Swahili",
+        "fa": "Farsça"
     },
     "beta": {
         "label": "BETA",
@@ -246,7 +249,14 @@
         "error_title": "Bir sorun çıktı",
         "success_joined_space": "Shira üzerinde {{spaceName}} alanına katıldınız.",
         "success_hint": "Kuruluşunuz sizinle bir sınav paylaştığında, doğrudan gelen kutunuza bir e-posta daveti alacaksınız.",
-        "error_message": "Yeniden deneyin veya sizi davet eden kişi ile görüşün."
+        "error_message": "Yeniden deneyin veya sizi davet eden kişi ile görüşün.",
+        "join_title": "Bitmek üzere",
+        "join_message": "{{spaceName}} alanına katılarak Shira <0>gizlilik ilkesini</0> kabul etmiş olursunuz.",
+        "privacy_consent_label": "Shira <0>gizlilik ilkesini</0> kabul ediyorum.",
+        "privacy_consent_aria_label": "Shira gizlilik ilkesini kabul ediyorum",
+        "joining": "Katılınıyor...",
+        "try_again": "Yeniden dene",
+        "join_button": "Alana katıl"
     },
     "navbar": {
         "home": "Giriş",
