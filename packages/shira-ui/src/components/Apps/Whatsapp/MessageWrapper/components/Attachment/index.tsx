@@ -45,7 +45,7 @@ export const Attachment: FunctionComponent<Props> = ({ name, explanationPosition
   const colorPair = getColor(name)
   return (
     <Wrapper>
-      {getExtension(name) === "PDF" ? <BlurredPDF name={name}/>
+      {getExtension(name) === "PDF" ? <BlurredPDF name={name} explanationPosition={explanationPosition}/>
         :
       <Card data-explanation={explanationPosition}>
         <IconInfoWrapper>
