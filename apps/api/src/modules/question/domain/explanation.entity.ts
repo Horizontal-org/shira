@@ -23,8 +23,7 @@ export class Explanation {
   @Column({ name: 'explanation_position', length: 150 })
   position: string;
 
-  @Column({ name: 'explanation_text', length: 150 })
-  // @Column({ name: 'explanation_text', length: 1000 })
+  @Column({ name: 'explanation_text', length: 1000 })
   text: string;
 
   @ManyToOne(() => Question, (question: Question) => question.explanations, {
