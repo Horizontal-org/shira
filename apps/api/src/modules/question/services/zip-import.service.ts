@@ -39,16 +39,14 @@ export class ZipImportService {
     const instance = plainToInstance(cls, parsed)
     const errors = await validate(instance as object)
     if (errors.length > 0) {
-      const explanationTextTooLong = errors.some((error) =>
-        error.property === 'explanations' && error.children?.some((explanationError) =>
-          explanationError.property === 'text' && explanationError.constraints?.maxLength,
-        ),
-      )
-      if (explanationTextTooLong) {
-        throw new InvalidQuestionMetadataException(
-          'Explanation text must be 1000 characters or fewer',
-          QuestionImportErrorCode.ExplanationTooLong,
+      const hasExplanationTextTooLong = (validationErrors: typeof errors): boolean =>
+        validationErrors.some((error) =>
+          (error.property === 'text' && error.constraints?.maxLength) ||
+          hasExplanationTextTooLong(error.children ?? []),
         )
+      const explanationTextTooLong = hasExplanationTextTooLong(errors)
+      if (explanationTextTooLong) {
+        throw new InvalidQuestionMetadataException('Explanation text must be 1000 characters or fewer')
       }
       throw new InvalidQuestionMetadataException(
         errors.map((error) => Object.values(error.constraints ?? {}).join(', ')).join('; '),
