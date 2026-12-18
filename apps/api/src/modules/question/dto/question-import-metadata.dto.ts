@@ -20,7 +20,7 @@ export class QuestionImportExplanationDto {
   index: string
 
   @IsString()
-  @MaxLength(150)
+  @MaxLength(1000, { message: 'Explanation text must be 1000 characters or fewer' })
   text: string
 }
 
