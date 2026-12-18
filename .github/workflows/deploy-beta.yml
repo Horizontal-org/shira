@@ -1,0 +1,45 @@
+---
+name: "Deploy beta"
+on:
+  workflow_run:
+    workflows:
+    - "Publish Docker image"
+    types:
+    - "completed"
+    branches:
+    - "beta"
+jobs:
+  deploy:
+    runs-on: "ubuntu-latest"
+    if: "github.event.workflow_run.conclusion == 'success'"
+    steps:
+    - name: "Deploy remotely"
+      uses: "appleboy/ssh-action@v1"
+      with:
+        host: "${{ secrets.BETA_HOST }}"
+        username: "${{ secrets.BETA_USERNAME }}"
+        key: "${{ secrets.BETA_KEY }}"
+        port: "${{ secrets.BETA_PORT }}"
+        script: "/home/${{ secrets.ALPHA_USERNAME }}/repo/deploy.sh"
+    - uses: "mattermost/action-mattermost-notify@master"
+      if: "success()"
+      with:
+        MATTERMOST_WEBHOOK_URL: "${{ secrets.MATTERMOST_WEBHOOK_URL }}"
+        PAYLOAD: |-
+          {
+            "text": "Deployed beta for ${{ github.repository }}",
+            "channel": "github-actions",
+            "username": "${{ github.triggering_actor }}",
+            "color": "#3f6a3a"
+          }
+    - uses: "mattermost/action-mattermost-notify@master"
+      if: "failure()"
+      with:
+        MATTERMOST_WEBHOOK_URL: "${{ secrets.MATTERMOST_WEBHOOK_URL }}"
+        PAYLOAD: |-
+          {
+            "text": "Deploy beta failed ${{ github.repository }}\n\nhttps://github.com/Horizontal-org/shira/actions/runs/${{ github.run_id }}",
+            "channel": "github-actions",
+            "username": "${{ github.triggering_actor }}",
+            "color": "#ff0000"
+          }
