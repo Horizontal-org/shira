@@ -17,10 +17,12 @@ export interface SidebarProps {
   selectedItemLabel?: string;
   onClose?: () => void;
   onCollapse: (collapsed: boolean) => void;
+  footerContent?: React.ReactNode;
 }
 
-export const Sidebar: React.FC<SidebarProps> = ({ menuItems, onClose, onCollapse, selectedItemLabel }) => {
+export const Sidebar: React.FC<SidebarProps> = ({ menuItems, onClose, onCollapse, selectedItemLabel, footerContent }) => {
   const [isCollapsed, setIsCollapsed] = useState(false);
+  const [isFooterContentVisible, setIsFooterContentVisible] = useState(true);
 
   const isBottomMenuItem = (item: SidebarMenuItem) =>
     item.position === 'bottom' || bottomMenuLabels.includes(item.label);
@@ -29,8 +31,15 @@ export const Sidebar: React.FC<SidebarProps> = ({ menuItems, onClose, onCollapse
   const bottomMenuItems = menuItems.filter(isBottomMenuItem);
 
   const toggleCollapse = () => {
-    setIsCollapsed(!isCollapsed);
-    onCollapse(!isCollapsed)
+    const nextCollapsed = !isCollapsed;
+    setIsCollapsed(nextCollapsed);
+    onCollapse(nextCollapsed);
+
+    if (nextCollapsed) {
+      setIsFooterContentVisible(false);
+    } else {
+      window.setTimeout(() => setIsFooterContentVisible(true), 250);
+    }
   };
 
   return (
@@ -62,6 +71,7 @@ export const Sidebar: React.FC<SidebarProps> = ({ menuItems, onClose, onCollapse
             </MainMenu>
 
             <BottomMenu>
+              {!isCollapsed && isFooterContentVisible && footerContent}
               {bottomMenuItems.map((item, index) => (
                 <MenuItem
                   key={index}

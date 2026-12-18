@@ -35,6 +35,7 @@ import { customMenuItems } from "../../utils/customMenuItems";
 import { DisplayNameModal } from "../modals/DisplayNameModal";
 import { useTemplateSubmission } from "../../hooks/useTemplateSubmission";
 import { ExportEntityModal } from "../modals/ExportEntityModal";
+import { PlanUpgradeSidebar } from "../PlanUpgradeSidebar";
 
 interface Props { }
 
@@ -46,7 +47,7 @@ interface DashboardLocationState {
   };
 }
 
-const FIRST_LOGIN_MODAL_MS = 5 * 60 * 1000; // 5 minutes
+const FIRST_SPACE_ENTRY_MODAL_KEY = "shira:first-space-entry-modal-shown";
 
 export const DashboardLayout: FunctionComponent<Props> = () => {
 
@@ -172,19 +173,19 @@ export const DashboardLayout: FunctionComponent<Props> = () => {
     setIsCheckoutSuccessModalOpen(searchParams.get("checkout") === "success");
   }, [searchParams]);
 
-  const isRecentlyCreated = Date.now() - new Date(user.createdAt).getTime() <= FIRST_LOGIN_MODAL_MS;
-  const isFromLogin = Boolean(location.state?.fromLogin);
-
   useEffect(() => {
-    setIsFirstLoginModalOpen(
-      Boolean(
-        isFromLogin &&
-        isRecentlyCreated &&
-        !isSelfHosted &&
-        searchParams.get("checkout") !== "success"
-      )
-    );
-  }, [isFromLogin, isRecentlyCreated, isSelfHosted, searchParams]);
+    if (!user?.email || searchParams.get("checkout") === "success") {
+      return;
+    }
+
+    const modalKey = `${FIRST_SPACE_ENTRY_MODAL_KEY}:${user.email.toLowerCase()}`;
+    if (localStorage.getItem(modalKey)) {
+      return;
+    }
+
+    localStorage.setItem(modalKey, "true");
+    setIsFirstLoginModalOpen(true);
+  }, [user?.email, searchParams]);
 
   useEffect(() => {
     const templateSelection = location.state?.addQuizFromTemplate;
@@ -298,6 +299,7 @@ export const DashboardLayout: FunctionComponent<Props> = () => {
         menuItems={menuItems}
         onCollapse={handleCollapse}
         selectedItemLabel={menuItems.find(m => m.path === '/dashboard').label}
+        footerContent={<PlanUpgradeSidebar />}
       />
 
       <MainContent $isCollapsed={isCollapsed}>

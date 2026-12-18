@@ -1,9 +1,10 @@
 import { FunctionComponent } from "react";
-import { Body1, Button2, H2, SubHeading2, Sidebar, styled, useAdminSidebar, ContentCard } from '@horizontal-org/shira-ui'
+import { Body1, Button, H2, SubHeading2, Sidebar, styled, useAdminSidebar, ContentCard, defaultTheme } from '@horizontal-org/shira-ui'
 import { useNavigate } from "react-router-dom";
 import { useTranslation } from "react-i18next";
 import { MobileResponsivenessBanner } from "../MobileResponsivenessBanner";
 import { customMenuItems } from "../../utils/customMenuItems";
+import { PlanUpgradeSidebar } from "../PlanUpgradeSidebar";
 
 interface Props { }
 
@@ -26,6 +27,7 @@ export const SupportLayout: FunctionComponent<Props> = () => {
       <Sidebar
         menuItems={menuItems}
         onCollapse={handleCollapse}
+        footerContent={<PlanUpgradeSidebar />}
         selectedItemLabel={menuItems.find(m => m.path === '/support').label}
       />
 
@@ -38,9 +40,11 @@ export const SupportLayout: FunctionComponent<Props> = () => {
             <ContentCard aria-labelledby="help-center-title">
               <CardTitle id="help-center-title">{t('support.help_center.title')}</CardTitle>
               <Body1>{t('support.help_center.description')}</Body1>
-              <HelpCenterLink href="https://shira.app/help/" target="_blank" rel="noopener noreferrer">
-                <Button2>{t('support.help_center.cta')}</Button2>
-              </HelpCenterLink>
+              <HelpCenterButton
+                text={t('support.help_center.cta')}
+                color={defaultTheme.colors.green7}
+                onClick={() => window.open("https://shira.app/help/", "_blank", "noopener,noreferrer")}
+              />
             </ContentCard>
             <ContentCard aria-labelledby="contact-title">
               <CardTitle id="contact-title">{t('support.contact.title')}</CardTitle>
@@ -116,26 +120,8 @@ const CardTitle = styled(SubHeading2)`
   margin-bottom: 12px;
 `;
 
-const HelpCenterLink = styled.a`
-  display: inline-flex;
-  align-items: center;
-  justify-content: center;
+const HelpCenterButton = styled(Button)`
   margin-top: 24px;
-  padding: 12px 20px;
-  border: 2px solid transparent;
-  border-radius: 100px;
-  background: ${props => props.theme.colors.green7};
-  color: ${props => props.theme.colors.light.white};
-  text-decoration: none;
-
-  &:hover {
-    background: ${props => props.theme.colors.green8};
-  }
-
-  &:focus-visible {
-    outline: 3px solid ${props => props.theme.colors.green7};
-    outline-offset: 3px;
-  }
 `;
 
 const EmailLink = styled.a`
