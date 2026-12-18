@@ -42,8 +42,8 @@ export const ImportEntityModal: FunctionComponent<Props> = ({
       onImportSuccess(id)
       handleClose()
     } catch (err) {
-      const { message } = handleHttpError(err)
-      handleError(message ?? "unknown_error")
+      const { code } = handleHttpError(err)
+      handleError(code ?? "unknown_error")
     } finally {
       setIsImporting(false)
     }

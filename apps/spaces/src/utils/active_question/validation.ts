@@ -2,6 +2,7 @@ import { ActiveQuestion, EmailContent, MessagingContent } from "../../store/type
 import {
   EMAIL_CONTENT_MAX_LENGTH,
   EMAIL_SUBJECT_MAX_LENGTH,
+  EXPLANATION_MAX_LENGTH,
   MESSAGE_CONTENT_MAX_LENGTH,
   QUESTION_NAME_MAX_LENGTH,
   SENDER_EMAIL_MAX_LENGTH,
@@ -10,8 +11,9 @@ import {
 } from "../inputLimits"
 import { hasRequiredValue } from "../validation"
 import { getEmailTextLength } from "../emailTextLength"
+import { Explanation } from "../../store/slices/explanation"
 
-type QuestionStepValidationReason = 'required' | 'characterLimit'
+type QuestionStepValidationReason = 'required' | 'characterLimit' | 'explanationCharacterLimit'
 
 export interface QuestionStepValidationResult {
   isValid: boolean
@@ -49,12 +51,17 @@ export const isQuestionInfoStepValid = (question?: ActiveQuestion) => {
   return { isValid: true }
 }
 
-export const isQuestionContentStepValid = (question?: ActiveQuestion) => {
+export const isQuestionContentStepValid = (question?: ActiveQuestion, explanations: Explanation[] = []) => {
   if (!question?.app || !question.content) {
     return {
       isValid: false,
       reason: 'required'
     }
+  }
+
+  const explanationOverLimit = explanations.some(explanation => (explanation.text ?? '').length > EXPLANATION_MAX_LENGTH)
+  if (explanationOverLimit) {
+    return { isValid: false, reason: 'explanationCharacterLimit' }
   }
 
   if (question.app.type === 'email') {
