@@ -69,7 +69,9 @@
         "create_quiz_button": "Create new quiz",
         "use_a_quiz_template_button": "Use a quiz template",
         "empty_state": "You don’t have any quizzes yet. Click on the “Create new quiz” button to get started.",
-        "create_limit_reached": "Upgrade your plan to create more quizzes."
+        "create_limit_reached": "Upgrade your plan to create more quizzes.",
+        "upgrade_message": "You are currently on the Starter plan.",
+        "upgrade": "Upgrade"
     },
     "learners": {
         "title": "Learners",

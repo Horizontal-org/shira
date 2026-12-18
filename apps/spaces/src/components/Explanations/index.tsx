@@ -208,17 +208,5 @@ interface StyledExplanation {
 const ExplanationBox = styled.div<StyledExplanation>`
   padding: 0px;
   border-radius: 16px;
-  background-color: ${props => props.theme.colors.light.paleGreen};
-  
-  > textarea {
-   background-color: ${props => props.theme.colors.light.paleGreen};
-  }
-
-  ${props => props.selected && `
-    background-color: white;
-
-    > textarea {
-      background-color: white;
-    }
-  `}
+  background-color: transparent;
 `

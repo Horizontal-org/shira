@@ -63,6 +63,33 @@ test('login opens the space, survives reload and logout removes access', async (
   await expect(page).toHaveURL(/\/login$/);
 });
 
+test('first space entry shows the welcome modal', async ({ page }) => {
+  // given: an authenticated user with an existing account
+  await page.route('http://localhost:13000/login', async route => {
+    const response = await route.fetch();
+    const body = await response.json();
+    body.user.createdAt = '2020-01-01T00:00:00.000Z';
+    await route.fulfill({ response, json: body });
+  });
+
+  await page.goto('/login');
+  await page.locator('#email-input').fill(account.email);
+  await page.locator('#password-input').fill(account.password);
+  await page.locator('#login-button').click();
+  await expect(page.locator('#dashboard-layout')).toBeVisible();
+
+  // then: the welcome modal appears even though the account is older than five minutes
+  const modal = page.locator('#first-login-modal');
+  await expect(modal).toBeVisible();
+  await modal.getByRole('button', { name: 'Get started' }).click();
+  await expect(modal).toBeHidden();
+
+  // and: later dashboard visits do not show it again
+  await page.reload();
+  await expect(page.locator('#dashboard-layout')).toBeVisible();
+  await expect(modal).toBeHidden();
+});
+
 test('expired authenticated session redirects to login and explains why', async ({ page }) => {
   // given: the user is signed in and their server session expires
   await page.goto('/login');

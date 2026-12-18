@@ -1,16 +1,17 @@
 import { FunctionComponent } from "react";
-import { 
-  DatingAppIcon, 
-  FacebookIcon, 
-  GmailIcon, 
+import { createPortal } from "react-dom";
+import {
+  DatingAppIcon,
+  FacebookIcon,
+  GmailIcon,
   InstagramIcon,
-  Modal, 
-  OutlookIcon, 
-  SMSIcon, 
+  Modal,
+  OutlookIcon,
+  SMSIcon,
   TelegramIcon,
-  WhatsAppIcon, 
+  WhatsAppIcon,
   CloseButton,
-  styled, 
+  styled,
   useTheme,
   PricingTable,
   PricingFeatureSection,
@@ -132,23 +133,23 @@ export const ViewPlansModal: FunctionComponent<Props> = ({
           label: t("modals.view_plans.comparison.rows.hosting"),
           tooltip: t("modals.view_plans.comparison.tooltips.hosting"),
           values: [
-            {type: 'text', value: t("modals.view_plans.comparison.values.cloud")},
-            {type: 'text', value: t("modals.view_plans.comparison.values.cloud")},
-            {type: 'text', value: t("modals.view_plans.comparison.values.cloud_on_premise")},
+            { type: 'text', value: t("modals.view_plans.comparison.values.cloud") },
+            { type: 'text', value: t("modals.view_plans.comparison.values.cloud") },
+            { type: 'text', value: t("modals.view_plans.comparison.values.cloud_on_premise") },
           ],
         },
         {
           label: t("modals.view_plans.comparison.rows.admin_dashboard"),
           tooltip: t("modals.view_plans.comparison.tooltips.admin_dashboard"),
-          values: [{type: 'check'}, {type: 'check'}, {type: 'check'}],
+          values: [{ type: 'check' }, { type: 'check' }, { type: 'check' }],
         },
         {
           label: t("modals.view_plans.comparison.rows.number_of_admins"),
           tooltip: t("modals.view_plans.comparison.tooltips.number_of_admins"),
           values: [
-            {type: 'text', value: t("modals.view_plans.comparison.values.one_admin")},
-            {type: 'text', value: t("modals.view_plans.comparison.values.unlimited_coming_soon")},
-            {type: 'text', value: t("modals.view_plans.comparison.values.unlimited_coming_soon")},
+            { type: 'text', value: t("modals.view_plans.comparison.values.one_admin") },
+            { type: 'text', value: t("modals.view_plans.comparison.values.unlimited_coming_soon") },
+            { type: 'text', value: t("modals.view_plans.comparison.values.unlimited_coming_soon") },
           ],
         },
       ],
@@ -159,26 +160,26 @@ export const ViewPlansModal: FunctionComponent<Props> = ({
         {
           label: t("modals.view_plans.comparison.rows.customizable_questions"),
           tooltip: t("modals.view_plans.comparison.tooltips.customizable_questions"),
-          values: [{type: 'check'}, {type: 'check'}, {type: 'check'}],
+          values: [{ type: 'check' }, { type: 'check' }, { type: 'check' }],
         },
         {
           label: t("modals.view_plans.comparison.rows.question_library"),
           tooltip: t("modals.view_plans.comparison.tooltips.question_library"),
-          values: [{type: 'check'}, {type: 'check'}, {type: 'check'}],
+          values: [{ type: 'check' }, { type: 'check' }, { type: 'check' }],
         },
         {
           label: t("modals.view_plans.comparison.rows.custom_quizzes"),
           tooltip: t("modals.view_plans.comparison.tooltips.custom_quizzes"),
           values: [
-            {type: 'text', value: t("modals.view_plans.comparison.values.up_to_three_custom_quizzes")},
-            {type: 'text', value: t("modals.view_plans.comparison.values.unlimited")},
-            {type: 'text', value: t("modals.view_plans.comparison.values.unlimited")},
+            { type: 'text', value: t("modals.view_plans.comparison.values.up_to_three_custom_quizzes") },
+            { type: 'text', value: t("modals.view_plans.comparison.values.unlimited") },
+            { type: 'text', value: t("modals.view_plans.comparison.values.unlimited") },
           ],
         },
         {
           label: t("modals.view_plans.comparison.rows.apps_available"),
           tooltip: t("modals.view_plans.comparison.tooltips.apps_available"),
-          values: [{type: 'custom', value: appsIcons}, {type: 'custom', value: appsIcons}, {type: 'custom', value: appsIcons}],
+          values: [{ type: 'custom', value: appsIcons }, { type: 'custom', value: appsIcons }, { type: 'custom', value: appsIcons }],
         },
       ],
     },
@@ -188,12 +189,12 @@ export const ViewPlansModal: FunctionComponent<Props> = ({
         {
           label: t("modals.view_plans.comparison.rows.public_quizzes"),
           tooltip: t("modals.view_plans.comparison.tooltips.public_quizzes"),
-          values: [{type: 'check'}, {type: 'check'}, {type: 'check'}],
+          values: [{ type: 'check' }, { type: 'check' }, { type: 'check' }],
         },
         {
           label: t("modals.view_plans.comparison.rows.private_quizzes"),
           tooltip: t("modals.view_plans.comparison.tooltips.private_quizzes"),
-          values: [{type: 'text', value: '-'}, {type: 'check'}, {type: 'check'}],
+          values: [{ type: 'text', value: '-' }, { type: 'check' }, { type: 'check' }],
         },
       ],
     },
@@ -203,17 +204,17 @@ export const ViewPlansModal: FunctionComponent<Props> = ({
         {
           label: t("modals.view_plans.comparison.rows.basic_analytics"),
           tooltip: t("modals.view_plans.comparison.tooltips.basic_analytics"),
-          values: [{type: 'check'}, {type: 'check'}, {type: 'check'}],
+          values: [{ type: 'check' }, { type: 'check' }, { type: 'check' }],
         },
         {
           label: t("modals.view_plans.comparison.rows.detailed_analytics"),
           tooltip: t("modals.view_plans.comparison.tooltips.detailed_analytics"),
-          values: [{type: 'text', value: '-'}, {type: 'check'}, {type: 'check'}],
+          values: [{ type: 'text', value: '-' }, { type: 'check' }, { type: 'check' }],
         },
         {
           label: t("modals.view_plans.comparison.rows.analysis_tools"),
           tooltip: t("modals.view_plans.comparison.tooltips.analysis_tools"),
-          values: [{type: 'text', value: '-'}, {type: 'check'}, {type: 'check'}],
+          values: [{ type: 'text', value: '-' }, { type: 'check' }, { type: 'check' }],
         },
       ],
     },
@@ -223,62 +224,65 @@ export const ViewPlansModal: FunctionComponent<Props> = ({
         {
           label: t("modals.view_plans.comparison.rows.phishing_readiness_assessment"),
           tooltip: t("modals.view_plans.comparison.tooltips.phishing_readiness_assessment"),
-          values: [{type: 'text', value: '-'}, {type: 'text', value: '-'}, {type: 'check'}],
+          values: [{ type: 'text', value: '-' }, { type: 'text', value: '-' }, { type: 'check' }],
         },
         {
           label: t("modals.view_plans.comparison.rows.preparedness_report"),
           tooltip: t("modals.view_plans.comparison.tooltips.preparedness_report"),
-          values: [{type: 'text', value: '-'}, {type: 'text', value: '-'}, {type: 'check'}],
+          values: [{ type: 'text', value: '-' }, { type: 'text', value: '-' }, { type: 'check' }],
         },
         {
           label: t("modals.view_plans.comparison.rows.tailor_made_training"),
           tooltip: t("modals.view_plans.comparison.tooltips.tailor_made_training"),
           values: [
-            {type: 'text', value: '-'},
-            {type: 'text', value: '-'},
-            {type: 'text', value: t("modals.view_plans.comparison.values.available_upon_request")}
+            { type: 'text', value: '-' },
+            { type: 'text', value: '-' },
+            { type: 'text', value: t("modals.view_plans.comparison.values.available_upon_request") }
           ],
         },
         {
           label: t("modals.view_plans.comparison.rows.priority_support"),
           tooltip: t("modals.view_plans.comparison.tooltips.priority_support"),
           values: [
-            {type: 'text', value: '-'},
-            {type: 'text', value: t("modals.view_plans.comparison.values.three_business_day_response_time")},
-            {type: 'text', value: t("modals.view_plans.comparison.values.one_business_day_response_time")}
+            { type: 'text', value: '-' },
+            { type: 'text', value: t("modals.view_plans.comparison.values.three_business_day_response_time") },
+            { type: 'text', value: t("modals.view_plans.comparison.values.one_business_day_response_time") }
           ],
-        },       
+        },
       ],
     },
   ];
 
   return (
-     <StyledModal
-      id="view-plans-modal"
-      isOpen={isModalOpen}
-      title={t("modals.view_plans.modal_title")}
-      titleIcon={
-        <CloseButton
-          iconSize={18}
-          onClick={onClose}
-          size={24}
+    createPortal(
+      <StyledModal
+        id="view-plans-modal"
+        isOpen={isModalOpen}
+        title={t("modals.view_plans.modal_title")}
+        titleIcon={
+          <CloseButton
+            iconSize={18}
+            onClick={onClose}
+            size={24}
+          />
+        }
+        primaryButtonText={t("buttons.close")}
+        secondaryButtonText=""
+        onPrimaryClick={onClose}
+        onClose={onClose}
+        size="large"
+      >
+        <PricingTable
+          learnMoreText={t("modals.view_plans.actions.learn_more")}
+          onLearnMoreClick={() => {
+            window.open("https://shira.app/pricing", "_blank");
+          }}
+          plans={plans}
+          sections={sections}
         />
-      }
-      primaryButtonText={t("buttons.close")}
-      secondaryButtonText=""
-      onPrimaryClick={onClose}
-      onClose={onClose}
-      size="large"
-    >
-      <PricingTable
-        learnMoreText={t("modals.view_plans.actions.learn_more")}
-        onLearnMoreClick={() => {
-          window.open("https://shira.app/pricing", "_blank");
-        }}
-        plans={plans}
-        sections={sections}
-      />
-    </StyledModal>
+      </StyledModal>,
+      document.body
+    )
   );
 };
 

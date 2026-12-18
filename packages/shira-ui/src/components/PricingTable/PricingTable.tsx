@@ -195,6 +195,7 @@ const PlansList = styled.div`
 
   @media (max-width: ${(props) => props.theme.breakpoints.md}) {
     grid-template-columns: 1fr;
+    row-gap: 16px;
   }
 `;
 

@@ -4,6 +4,7 @@ import blurredAsset from "./assets/blurred-pdf.png";
 
 interface Props {
   name: string
+  explanationPosition?: string
 }
 
 // deterministic way to get a random-seeming page count based on the input name :)
@@ -11,11 +12,11 @@ const generatePageCount = (name: string) => {
     return (name.length % 6) + 2
 }
 
-export const BlurredPDF:FunctionComponent<Props> = ({ name }) => {
+export const BlurredPDF:FunctionComponent<Props> = ({ name, explanationPosition }) => {
   return (
     <Wrapper>
       <BlurryImage bg={blurredAsset}/>
-      <ContentWrapper>
+      <ContentWrapper data-explanation={explanationPosition}>
           <NameContainer>{name}</NameContainer>
           <MetadataContainer>
               <span>{generatePageCount(name)} pages</span>

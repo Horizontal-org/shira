@@ -9,6 +9,11 @@ export const signInAsUser = async (page: Page) => {
   await page.locator('#password-input').fill(account.password);
   await page.locator('#login-button').click();
   await expect(page.locator('#dashboard-layout')).toBeVisible();
+
+  const welcomeModal = page.locator('#first-login-modal');
+  if (await welcomeModal.isVisible()) {
+    await welcomeModal.getByRole('button', { name: 'Get started' }).click();
+  }
 };
 
 export const deleteQuiz = async (page: Page, quizId: number | undefined) => {
