@@ -1,4 +1,3 @@
-import { App } from 'src/modules/app/domain';
 import {
   Entity,
   Column,
