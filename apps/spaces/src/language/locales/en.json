@@ -217,6 +217,7 @@
         "header_title": "Create a new question",
         "header_required_tooltip": "Required fields cannot be left blank",
         "header_character_limit_tooltip": "One or more fields exceed the character limit.",
+        "explanation_character_limit_tooltip": "Explanations must be 1000 characters or fewer.",
         "tabs": {
             "question_info": {
                 "tab_title": "Question info",
@@ -1135,6 +1136,10 @@
             "invalid_metadata": {
                 "title": "Error: Invalid file",
                 "subtitle": "Please make sure the file is a .zip that contains the quiz data, metadata and assets."
+            },
+            "explanation_too_long": {
+                "title": "Error: Explanation is too long",
+                "subtitle": "Each explanation must be 1000 characters or fewer. Please shorten the explanation in metadata.json and try again."
             },
             "file_too_large": {
                 "title": "Error: File is too large",
