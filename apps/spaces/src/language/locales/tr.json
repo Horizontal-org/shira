@@ -1,0 +1,1292 @@
+{
+    "languages": {
+        "en": "İngilizce",
+        "es": "İspanyolca",
+        "fr": "Fransızca",
+        "cn": "Çince (Basitleştirilmiş)",
+        "ar": "Arapça",
+        "ru": "Rusça"
+    },
+    "sidebar": {
+        "quizzes": "Sınavlar",
+        "learners": "Öğrenenler",
+        "templates": "Kalıplar",
+        "support": "Destek",
+        "settings": "Ayarlar",
+        "logout": "Oturumu kapat"
+    },
+    "banner": {
+        "label": "NOT",
+        "message": "Shira alanları henüz daha küçük ekranlarda kullanılamıyor. Daha iyi bir deneyim için lütfen alanlara 800 pikselden daha geniş bir ekran ile erişin."
+    },
+    "login": {
+        "title": "Oturum aç",
+        "subtitle": "Özel Shira alanınıza erişmek için oturum açın.",
+        "email_placeholder": "E-posta",
+        "password_placeholder": "Parola",
+        "reset_password": "Parolamı unuttum",
+        "login_header_button": "Oturum aç",
+        "loading_button": "Oturum açılıyor...",
+        "error_message": "Hata: E-posta adresiniz veya parolanız yanlış.",
+        "session_expired_title": "Oturumunuz kapatıldı",
+        "session_expired_description": "Oturumunuz süresi dolduğu için otomatik olarak kapatıldı. İlerlemek için yeniden oturum açın.",
+        "session_expired_action": "Tamam"
+    },
+    "reset_password": {
+        "title": "Parolayı sıfırla",
+        "subtitle": "Shira hesabınızın e-posta adresini yazın. Parola sıfırlama yönergesinin bulunduğu bir e-posta alacaksınız.",
+        "email_placeholder": "E-posta (zorunlu)",
+        "send_button": "Sıfırlama e-postasını gönder",
+        "success_title": "E-posta kutunuza bakın",
+        "success_description": "E-posta adresinize bir parola sıfırlama e-postası gönderdik.",
+        "success_info": "Bir e-posta almadınız mı? Yazdığınız e-posta adresinin doğru olduğundan emin olun, istenmeyen klasörünüze bakın veya <0>{{contact_email}}</0> adresinden bize yazın",
+        "create_title": "Yeni parola oluştur",
+        "create_subtitle": "Parolanız en az 8 karakter uzunluğunda olmalıdır.",
+        "new_password_placeholder": "Yeni parola (zorunlu)",
+        "confirm_password_placeholder": "Yeni parola onayı (zorunlu)",
+        "reset_button": "Parolayı sıfırla",
+        "expired_title": "Ne yazık ki bir sorun çıktı",
+        "expired_description": "Açtığınız bağlantı geçersiz veya süresi dolmuş. Lütfen kuruluşunuz ile görüşün veya destek almak için contact@wearehorizontal.org adresine e-posta gönderin.",
+        "validation": {
+            "email_required": "E-posta adresinin yazılması zorunludur",
+            "invalid_email": "Geçerli bir e-posta adresi yazın",
+            "password_required": "Parolanın yazılması zorunludur",
+            "password_min_length": "Parola en az 8 karakter uzunluğunda olmalıdır",
+            "confirm_password_required": "Lütfen parolanızı onaylayın",
+            "passwords_mismatch": "Parola ile onayı aynı değil",
+            "incorrect_password": "Parola yanlış."
+        },
+        "reset_success_title": "Parola güncelendi",
+        "reset_success_description": "Şimdi yeni parolanız ile oturum açabilirsiniz."
+    },
+    "confirm_email_update": {
+        "success_title": "E-posta adresi güncellendi",
+        "success_description": "E-posta adresiniz doğrulandı. Artık yeni e-posta adresinizle oturum açabilirsiniz."
+    },
+    "dashboard": {
+        "title": "Sınavlar",
+        "subtitle": "Sınav oluşturma, yayınlama, yayından kaldırma ve silme gibi işlemler ile sınavlarınızı buradan yönetin.",
+        "create_quiz_button": "Yeni sınav oluştur",
+        "use_a_quiz_template_button": "Bir sınav kalıbı kullan",
+        "empty_state": "Henüz bir sınavınız yok. Başlamak için \"Yeni sınav oluştur\" düğmesine tıklayın.",
+        "create_limit_reached": "Daha fazla sınav oluşturmak için tarifenizi yükseltin."
+    },
+    "learners": {
+        "title": "Öğrenenler",
+        "subtitle": "Oluşturduğunuz özel sınavlara kimlerin girebileceğini yönetin.",
+        "empty_state": "Alanınızda henüz kayıtlı bir öğrenen yok. Başlamak için yeni bir öğrenen davet edin.",
+        "sub_required": "Bu özellik geçerli tarifeniz içinde bulunmuyor. <0>Tarifeleri görüntüle</0>",
+        "table": {
+            "learner": "Öğrenen",
+            "registration": "Kayıt",
+            "quiz_status": "Sınav durumu",
+            "invited_at": "Davet edilme tarihi",
+            "invited_tag": "Davet edildi",
+            "registered_tag": "Kaydoldu",
+            "submitted_tag": "Gönderildi",
+            "not_submitted_tag": "Gönderilmedi"
+        },
+        "assign_dialog": {
+            "registered_title": "Kayıtlı öğrenenler",
+            "registered_description": "Bu sınavın atanacağı bir veya birkaç öğrenen seçin.",
+            "registered_description_2": "Aşağıdaki listede yalnızca kayıt işlemini tamamlayan Öğrenenler görüntüleniyor. <0>Öğrenenler bölümünden</0> kayıtlı öğrenenleri yönetebilir ve yenilerini davet edebilir veya <1>buradan</1> onlarla ilgili bilgi edinebilirsiniz.",
+            "assign_button": "Öğrenenlere ata",
+            "assign_title": "\"{{quiz_title}}\" sınavını öğrenenlere ata",
+            "no_learners": "Alanınızda herhangi bir kayıtlı öğrenen yok.",
+            "all_learners_registered": "Bu sınav kayıtlı tüm öğrenenlere zaten atanmış.",
+            "disabled_tooltip": "Bu sınavı öğrenenlere atamak için en az 1 soru oluşturun."
+        }
+    },
+    "quizzes": {
+        "filter": {
+            "all_quizzes": "Tüm sınavlar",
+            "published": "Yayınlanmış",
+            "unpublished": "Yayınlanmamış"
+        },
+        "last_modified": "Son değiştirilme: {{date}}",
+        "publish_toggle": "Yayınlanmış",
+        "actions": {
+            "edit": "Düzenle",
+            "duplicate": "Çoğalt"
+        }
+    },
+    "quiz": {
+        "public_subtitle": "Sınav soruları oluşturun, sınav bağlantınızı paylaşın ve sonuçları izleyin. Shira, internet bağlantınız olduğunda çalışmanızı otomatik olarak kaydeder.",
+        "private_subtitle": "Sınav soruları oluşturun, öğrenenleri yönetin ve sonuçları izleyin. Shira, internet bağlantınız olduğunda çalışmanızı otomatik olarak kaydeder.",
+        "publish_toggle": {
+            "published": "Yayınlanmış",
+            "unpublished": "Yayınlanmamış",
+            "disabled_tooltip": "Sınavınızı yayınlamak için en az 1 soru oluşturun."
+        },
+        "actions": {
+            "rename": "Yeniden adlandır",
+            "duplicate": "Çoğalt",
+            "copy_link": "Sınav bağlantısını kopyala",
+            "submit_as_template": "Kalıp olarak gönder",
+            "submit_as_template_disabled_tooltip": "Sınavınızı kalıp olarak göndermek için en az 1 soru oluşturun.",
+            "copy_link_disabled_tooltip": "Sınav bağlantınızı kopyalamak için en az 1 soru oluşturun.",
+            "delete": "Sil"
+        },
+        "tabs": {
+            "questions": "Sorular",
+            "results": "Sonuçlar",
+            "learners": "Öğrenenler",
+            "settings": "Ayarlar"
+        },
+        "visibility": {
+            "public": "Herkese açık",
+            "private": "Özel"
+        },
+        "settings": {
+            "title": "Sınav kipi",
+            "assessment": {
+                "title": "Değerlendirme kipi",
+                "description": "Öğrenenler, gerçek başarım düzeylerini ölçmek için kimlik avı algılama becerilerini geri bildirim veya açıklama yapmadan ölçebilir."
+            },
+            "learning": {
+                "title": "Öğrenme kipi",
+                "description": "Öğrenenler, kimlik avını farketme becerilerini geliştirmelerine yardımcı olmak için her yanıttan sonra anında geri bildirim ve açıklamalar alır."
+            }
+        }
+    },
+    "questions_tab": {
+        "create_question_button": "Soru oluştur",
+        "create_note_button": "Not oluştur",
+        "use_library_question_button": "Bir soru kalıbı kullan",
+        "action_tooltips": {
+            "more_actions": "Diğer işlemler",
+            "edit": "Düzenle",
+            "duplicate": "Çoğalt",
+            "submit_as_template": "Kalıp olarak gönder",
+            "export": "Soruyu dışa aktar",
+            "delete": "Sil"
+        },
+        "columns": {
+            "type": {
+                "note": "Not"
+            }
+        }
+    },
+    "no_questions": {
+        "subtitle": "Henüz bir sorunuz yok. Kendi sorunuzu oluşturun veya Shira kitaplığından bir soru ekleyin."
+    },
+    "learner_quiz_tab": {
+        "empty_state": {
+            "description": "Bu sınavda henüz bir öğrenen yok. Başlamak için \"Öğrenenlere ata\" düğmesine tıklayın."
+        },
+        "table": {
+            "description": "Bunlar, bu sınava atanmış öğrenenlerdir."
+        }
+    },
+    "create_note": {
+        "header_title": "Yeni bir not oluştur",
+        "edit_header_title": "Notu düzenle",
+        "header_required_tooltip": "Doldurulması zorunlu alanlar boş bırakılamaz",
+        "header_character_limit_tooltip": "Bir ya da birkaç alan karakter sayısı sınırını aşıyor.",
+        "breadcrumbs": {
+            "content": "Not içeriği",
+            "preview": "Ön izleme"
+        },
+        "note_info": {
+            "note_name": {
+                "title": "Not adı",
+                "subtitle": "Bu notun ne ile ilgili olduğunu anımsatan bu adı yalnızca siz görebilirsiniz",
+                "placeholder": "Not adı"
+            },
+            "note_content": {
+                "title": "Not içeriği",
+                "subtitle": "Görüntülenecek notu yazın. Notlar sorulardan önce, sonra veya sorular arasında görüntülenir. Daha fazla bağlam ve bilgi sunmak için yazı, bağlantı ve görsel içerebilir.",
+                "placeholder": ""
+            }
+        },
+        "preview": {
+            "subtitle": "Notunuz öğrenenlere böyle görünecek."
+        }
+    },
+    "create_question": {
+        "html_editor": {
+            "title": "HTML kaynağı",
+            "fix_errors": "İlerlemeden önce HTML hatalarını düzeltin.",
+            "explanation_tooltip": "Bir açıklama eklemek için yazıyı seçin veya imleci bir HTML kod imine getirin.",
+            "errors": {
+                "syntax": "Vurgulanan konumun yakınındaki HTML kodunu kontrol edin"
+            }
+        },
+        "header_title": "Yeni bir soru oluştur",
+        "header_required_tooltip": "Doldurulması zorunlu alanlar boş bırakılamaz",
+        "header_character_limit_tooltip": "Bir ya da birkaç alan karakter sayısı sınırını aşıyor.",
+        "tabs": {
+            "question_info": {
+                "tab_title": "Soru bilgileri",
+                "question_name": {
+                    "title": "Soru adı",
+                    "subtitle": "Bu adı, bu sorunun neyle ilgili olduğunu anımsamak için yalnızca siz görebileceksiniz",
+                    "question_name_placeholder": "Soru adı"
+                },
+                "phishing": {
+                    "title": "Kimlik avı girişimi mi?",
+                    "yes": "Evet",
+                    "no": "Hayır"
+                },
+                "apps": {
+                    "title": "Seçilmiş uygulama"
+                },
+                "editor": {
+                    "title": "Düzenleyici",
+                    "simple": "Basit düzenleyici",
+                    "advanced": "Gelişmiş HTML düzenleyici"
+                }
+            },
+            "content": {
+                "tab_title": "İçerik",
+                "phishing": "Bir kimlik avı iletisi yazıyorsunuz",
+                "legitimate": "Normal bir ileti yazıyorsunuz",
+                "message": "",
+                "message2": "",
+                "message3": "",
+                "message_variables": "",
+                "message_explanations": "",
+                "explanation_content_placeholder": "",
+                "explanation_tooltip": "",
+                "explanation_attachment_tooltip": "",
+                "sender": {
+                    "title": "",
+                    "subtitle": "",
+                    "placeholder": ""
+                },
+                "sender_email": {
+                    "title": "",
+                    "subtitle": "",
+                    "placeholder": ""
+                },
+                "email_subject": {
+                    "title": "",
+                    "subtitle": "",
+                    "placeholder": ""
+                },
+                "email_body_content": {
+                    "title": "",
+                    "subtitle": ""
+                },
+                "attachment_button": "",
+                "explanations": {
+                    "title": ""
+                },
+                "sender_phone": {
+                    "title": "",
+                    "subtitle": "",
+                    "placeholder": ""
+                },
+                "message_content": {
+                    "title": "",
+                    "subtitle": ""
+                },
+                "add_message_text": "",
+                "add_image_attachment": "",
+                "upload_image": "",
+                "link_text": {
+                    "set_title": "",
+                    "edit_title": "",
+                    "subtitle": "",
+                    "placeholder": ""
+                },
+                "message_text": ""
+            },
+            "preview": {
+                "tab_title": "",
+                "subtitle": "",
+                "show_explanations": "",
+                "hide_explanations": "",
+                "next_explanation": "",
+                "previous_explanation": "",
+                "no_explanations": "",
+                "aria_label": ""
+            }
+        }
+    },
+    "library": {
+        "empty_search": {
+            "title": "",
+            "subtitle": ""
+        },
+        "title": "",
+        "subtitle": "",
+        "cards": {
+            "quizzes": {
+                "title": ""
+            },
+            "questions": {
+                "title": ""
+            }
+        }
+    },
+    "templates": {
+        "title": "",
+        "subtitle": "",
+        "my_submissions": "",
+        "back_to_templates": "",
+        "my_submissions_description": "",
+        "submissions_tabs": {
+            "quizzes": "",
+            "questions": ""
+        },
+        "submissions_table": {
+            "quiz_name": "",
+            "question_name": "",
+            "date_submitted": "",
+            "status": "",
+            "type": "",
+            "app": "",
+            "actions": "",
+            "preview": ""
+        },
+        "submission_status": {
+            "title": "",
+            "help_tooltip": "",
+            "in_review": "",
+            "accepted": "",
+            "rejected": ""
+        },
+        "submission_rejection": {
+            "title": "",
+            "open": ""
+        },
+        "submissions_empty_state": {
+            "subtitle": "",
+            "learn_more": ""
+        },
+        "display_name": {
+            "title": "",
+            "description": "",
+            "input": ""
+        },
+        "submit_quiz": {
+            "header_title": "",
+            "submit": "",
+            "title": "",
+            "review_notice": "",
+            "name": "",
+            "name_hint": "",
+            "name_placeholder": "",
+            "description": "",
+            "description_hint": "",
+            "description_placeholder": "",
+            "language": "",
+            "language_hint": "",
+            "language_placeholder": "",
+            "tags": "",
+            "tags_hint": "",
+            "tags_placeholder": "",
+            "terms": "",
+            "success": "",
+            "error": ""
+        },
+        "submit_question": {
+            "header_title": "",
+            "submit": "",
+            "title": "",
+            "review_notice": "",
+            "name": "",
+            "name_hint": "",
+            "name_placeholder": "",
+            "description": "",
+            "description_hint": "",
+            "description_placeholder": "",
+            "language": "",
+            "language_hint": "",
+            "language_placeholder": "",
+            "tags": "",
+            "tags_hint": "",
+            "tags_placeholder": "",
+            "terms": "",
+            "success": "",
+            "error": ""
+        },
+        "quiz_templates": {
+            "title": "",
+            "description": ""
+        },
+        "question_templates": {
+            "title": "",
+            "description": ""
+        }
+    },
+    "question_library": {
+        "tab_header_title": "",
+        "search_placeholder": "",
+        "search_results": "",
+        "search_results_plural": "",
+        "sort_by": "",
+        "sort_options": {
+            "newest_to_oldest": "",
+            "oldest_to_newest": "",
+            "question_name_asc": "",
+            "question_name_desc": ""
+        },
+        "filters": "",
+        "filters_panel": {
+            "language": "",
+            "tag": "",
+            "creator": "",
+            "apps": "",
+            "type": "",
+            "clear_all": "",
+            "selected_count": ""
+        },
+        "columns": {
+            "question_name": "",
+            "creator": "",
+            "created_on": "",
+            "type": {
+                "title": "",
+                "phishing": "",
+                "legitimate": ""
+            },
+            "language": {
+                "title": "",
+                "placeholder": ""
+            },
+            "app": {
+                "title": "",
+                "messaging_type": "",
+                "email_type": "",
+                "apps": {
+                    "whatsapp": "",
+                    "facebook_messenger": "",
+                    "dating_app": "",
+                    "sms": "",
+                    "gmail": "",
+                    "outlook": ""
+                }
+            },
+            "actions": {
+                "title": "",
+                "add_aria_label": "",
+                "preview_aria_label": "",
+                "disabled_tooltip": ""
+            }
+        }
+    },
+    "quiz_library": {
+        "header_title": "",
+        "search_placeholder": "",
+        "search_results": "",
+        "search_results_plural": "",
+        "sort_by": "",
+        "sort_options": {
+            "newest_to_oldest": "",
+            "oldest_to_newest": "",
+            "quiz_name_asc": "",
+            "quiz_name_desc": ""
+        },
+        "filters": "",
+        "filters_panel": {
+            "language": "",
+            "tag": "",
+            "creator": "",
+            "clear_all": "",
+            "selected_count": "",
+            "all_languages": "",
+            "all_tags": "",
+            "all_creators": ""
+        },
+        "view_template": "",
+        "use_template": "",
+        "report_issue": "",
+        "preview": {
+            "subtitle": "",
+            "languages": "",
+            "tags": "",
+            "creator": "",
+            "created_on": "",
+            "preview_full_quiz": "",
+            "use_template": "",
+            "back_to_quiz_template": "",
+            "no_questions": "",
+            "columns": {
+                "question_name": "",
+                "type": "",
+                "language": "",
+                "app": "",
+                "actions": "",
+                "preview": ""
+            }
+        },
+        "title": "",
+        "subtitle": "",
+        "empty_search": {
+            "title": "",
+            "subtitle": ""
+        }
+    },
+    "results_tab": {
+        "disabled": {
+            "message": "",
+            "go_to_settings": ""
+        },
+        "title": "",
+        "completed_quizzes": {
+            "title": "",
+            "subtitle": ""
+        },
+        "average_score": {
+            "title": "",
+            "subtitle": "",
+            "empty_subtitle": ""
+        },
+        "rate": {
+            "title": "",
+            "subtitle": ""
+        },
+        "by_question": {
+            "title": "",
+            "description": "",
+            "empty_state": "",
+            "table": {
+                "type": "",
+                "question_name": "",
+                "score": "",
+                "loading": ""
+            }
+        },
+        "by_learner": {
+            "title": "",
+            "description": "",
+            "empty_state": "",
+            "table": {
+                "learner": "",
+                "date": "",
+                "score": "",
+                "loading": ""
+            }
+        }
+    },
+    "learners_bulk_import": {
+        "header_title": "",
+        "tabs": {
+            "upload_csv": {
+                "tab_title": "",
+                "subtitle": "",
+                "section_title": "",
+                "drag_title": "",
+                "or": "",
+                "file_type": "",
+                "file_size": "",
+                "remove_file": "",
+                "upload_complete": "",
+                "upload_success": "",
+                "uploading": "",
+                "invalid_file_format": "",
+                "invalid_file_format_description": "",
+                "upload_error": "",
+                "upload_error_description": "",
+                "too_many_rows_error": "",
+                "too_many_rows_error_description": "",
+                "invalid_formatting": "",
+                "invalid_formatting_description": ""
+            },
+            "verify_learners": {
+                "tab_title": "",
+                "subtitle": "",
+                "error_tab": "",
+                "skipped_tab": "",
+                "valid_tab": "",
+                "description_error": "",
+                "description_skipped": "",
+                "description_valid": "",
+                "table_row": "",
+                "table_name": "",
+                "table_email": "",
+                "table_error": "",
+                "table_skip_reason": "",
+                "table_status": "",
+                "validated": "",
+                "empty_error": "",
+                "empty_skipped": "",
+                "empty_valid": "",
+                "upload_tooltip": ""
+            },
+            "review": {
+                "tab_title": "",
+                "subtitle": "",
+                "table_row": "",
+                "table_name": "",
+                "table_email": "",
+                "table_status": ""
+            }
+        }
+    },
+    "support": {
+        "title": "",
+        "help_center": {
+            "title": "",
+            "description": "",
+            "cta": ""
+        },
+        "contact": {
+            "title": "",
+            "description": ""
+        },
+        "subtitle": ""
+    },
+    "settings": {
+        "title": "",
+        "subtitle": "",
+        "version": "",
+        "tabs": {
+            "account": "",
+            "subscription": "",
+            "general": ""
+        },
+        "subscription": {
+            "current_plan": "",
+            "view_plans": "",
+            "manage_plan": "",
+            "upgrade": ""
+        },
+        "sections": {
+            "email": {
+                "title": "",
+                "action": ""
+            },
+            "password": {
+                "title": "",
+                "last_updated": "",
+                "action": ""
+            },
+            "language": {
+                "title": "",
+                "description": ""
+            },
+            "results": {
+                "title": "",
+                "description": "",
+                "enable_button": "",
+                "disable_button": ""
+            }
+        },
+        "checkout_success": {
+            "all_done": "",
+            "success_message": ""
+        }
+    },
+    "buttons": {
+        "ok": "",
+        "cancel": "",
+        "no_thanks": "",
+        "close": "",
+        "exit": "",
+        "save": "",
+        "back": "",
+        "delete": "",
+        "next": "",
+        "continue": "",
+        "login": "",
+        "send_invitation": "",
+        "send_invitations": "",
+        "try_again": "",
+        "unassign": "",
+        "invite_learner": "",
+        "invite_learners_bulk": "",
+        "delete_learners": "",
+        "unassign_learners": "",
+        "assign_via_email": "",
+        "start_over": "",
+        "feedback": "",
+        "download_template": "",
+        "view_guidelines": "",
+        "browse_files": "",
+        "i_understand": "",
+        "back_home": "",
+        "back_to_quizzes": "",
+        "learn_more": "",
+        "manage_plan": "",
+        "go_to_settings": ""
+    },
+    "modals": {
+        "update_results_enabled": {
+            "title_enable": "",
+            "title_disable": "",
+            "content_enable": "",
+            "content_disable": ""
+        },
+        "create_quiz": {
+            "button": "",
+            "title": "",
+            "placeholder": ""
+        },
+        "duplicate_quiz": {
+            "title": "",
+            "subtitle": "",
+            "quiz_name": "",
+            "quiz_name_placeholder": ""
+        },
+        "add_quiz_from_template": {
+            "title": "",
+            "subtitle": "",
+            "input_label": ""
+        },
+        "quiz_limit": {
+            "title": "",
+            "message_1": "",
+            "message_2": ""
+        },
+        "first_login": {
+            "title": "",
+            "description": "",
+            "actions": {
+                "view_plans": "",
+                "get_started": ""
+            },
+            "plan_names": {
+                "starter": "",
+                "pro": "",
+                "enterprise": ""
+            }
+        },
+        "rename_quiz": {
+            "title": "",
+            "input_placeholder": ""
+        },
+        "quiz_visibility": {
+            "title": "",
+            "subtitle": "",
+            "description": "",
+            "public_option": {
+                "title": "",
+                "description": ""
+            },
+            "private_option": {
+                "title": "",
+                "description": "",
+                "forbidden_tooltip": "",
+                "forbidden": ""
+            }
+        },
+        "publish_quiz": {
+            "title": "",
+            "private_subtitle_1": "",
+            "private_subtitle_2": "",
+            "public_subtitle_1": "",
+            "submit": "",
+            "close": ""
+        },
+        "unpublish_quiz_with_questions": {
+            "title": "",
+            "message": "",
+            "confirm": ""
+        },
+        "delete_quiz": {
+            "title": "",
+            "subtitle": "",
+            "note": "",
+            "message": ""
+        },
+        "delete_question": {
+            "title": "",
+            "message": "",
+            "note": "",
+            "warning": ""
+        },
+        "delete_note": {
+            "title": "",
+            "message": ""
+        },
+        "unpublish_quiz_on_delete": {
+            "title": "",
+            "message": "",
+            "confirm": ""
+        },
+        "exit_question": {
+            "title": "",
+            "message": ""
+        },
+        "exit_note": {
+            "title": "",
+            "message": ""
+        },
+        "csv_formatting_guidelines": {
+            "title": "",
+            "header_row_title": "",
+            "header_row_body": "",
+            "first_column_title": "",
+            "first_column_body": "",
+            "second_column_title": "",
+            "second_column_body": "",
+            "footer": ""
+        },
+        "exit_bulk_import": {
+            "title": "",
+            "message": ""
+        },
+        "bulk_invite_sent": {
+            "title": "",
+            "description": ""
+        },
+        "edit_question_confirmation": {
+            "title": "",
+            "message": ""
+        },
+        "attachment_file": {
+            "title": "",
+            "file_name": "",
+            "file_type": "",
+            "explanation": "",
+            "field_type": {
+                "title:": "",
+                "image": "",
+                "video": "",
+                "audio": "",
+                "document": "",
+                "other": ""
+            }
+        },
+        "variables_modal": {
+            "message": "",
+            "message2": "",
+            "message3": "",
+            "name": "",
+            "name_explanation": "",
+            "email": "",
+            "email_explanation": "",
+            "title": "",
+            "ok": ""
+        },
+        "explanations_modal": {
+            "title": "",
+            "message": "",
+            "message2": "",
+            "list": {
+                "fields": "",
+                "content": "",
+                "attachments": ""
+            },
+            "ok": ""
+        },
+        "no_explanations": {
+            "title": "",
+            "message": "",
+            "add": ""
+        },
+        "invite_learner": {
+            "title": "",
+            "subtitle": "",
+            "name_placeholder": "",
+            "email_placeholder": ""
+        },
+        "delete_learner": {
+            "title": "",
+            "subtitle": ""
+        },
+        "delete_learners": {
+            "title": "",
+            "subtitle": ""
+        },
+        "unassign_learner": {
+            "title": "",
+            "subtitle": ""
+        },
+        "unassign_learners_plural": {
+            "title": "",
+            "subtitle": ""
+        },
+        "start_over_bulk_import": {
+            "title": "",
+            "message": ""
+        },
+        "change_email": {
+            "title": "",
+            "subtitle": "",
+            "input_placeholder": ""
+        },
+        "change_email_success": {
+            "title": "",
+            "description": "",
+            "didnt_receive": "",
+            "button": ""
+        },
+        "change_password": {
+            "title": "",
+            "subtitle": "",
+            "current_password_placeholder": "",
+            "new_password_placeholder": "",
+            "confirm_password_placeholder": ""
+        },
+        "view_plans": {
+            "modal_title": "",
+            "actions": {
+                "current_plan": "",
+                "downgrade": "",
+                "learn_more": ""
+            },
+            "comparison": {
+                "admin_management": "",
+                "customization": "",
+                "access_control": "",
+                "compliance": "",
+                "custom_support": "",
+                "rows": {
+                    "hosting": "",
+                    "admin_dashboard": "",
+                    "number_of_admins": "",
+                    "customizable_questions": "",
+                    "question_library": "",
+                    "custom_quizzes": "",
+                    "apps_available": "",
+                    "public_quizzes": "",
+                    "private_quizzes": "",
+                    "basic_analytics": "",
+                    "detailed_analytics": "",
+                    "analysis_tools": "",
+                    "tailor_made_training": "",
+                    "priority_support": "",
+                    "phishing_readiness_assessment": "",
+                    "preparedness_report": ""
+                },
+                "values": {
+                    "cloud": "",
+                    "cloud_on_premise": "",
+                    "one_admin": "",
+                    "unlimited": "",
+                    "unlimited_coming_soon": "",
+                    "up_to_three_custom_quizzes": "",
+                    "available_upon_request": "",
+                    "three_business_day_response_time": "",
+                    "one_business_day_response_time": ""
+                },
+                "tooltips": {
+                    "hosting": "",
+                    "admin_dashboard": "",
+                    "number_of_admins": "",
+                    "customizable_questions": "",
+                    "question_library": "",
+                    "custom_quizzes": "",
+                    "apps_available": "",
+                    "public_quizzes": "",
+                    "private_quizzes": "",
+                    "basic_analytics": "",
+                    "detailed_analytics": "",
+                    "analysis_tools": "",
+                    "tailor_made_training": "",
+                    "priority_support": "",
+                    "phishing_readiness_assessment": "",
+                    "preparedness_report": ""
+                },
+                "title": ""
+            },
+            "plans": {
+                "starter": {
+                    "title": "",
+                    "description": "",
+                    "price": "",
+                    "cta": ""
+                },
+                "pro": {
+                    "title": "",
+                    "description": "",
+                    "price": "",
+                    "cta": ""
+                },
+                "enterprise": {
+                    "title": "",
+                    "description": "",
+                    "price": "",
+                    "cta": ""
+                }
+            },
+            "title": ""
+        },
+        "create_entity": {
+            "quiz": {
+                "title": "",
+                "subtitle": "",
+                "template_title": "",
+                "template_subtitle": "",
+                "scratch_title": "",
+                "scratch_subtitle": "",
+                "import_title": "",
+                "create_button": ""
+            },
+            "question": {
+                "title": "",
+                "subtitle": "",
+                "template_title": "",
+                "template_subtitle": "",
+                "scratch_title": "",
+                "scratch_subtitle": "",
+                "import_title": "",
+                "create_button": ""
+            }
+        },
+        "export": {
+            "quiz": {
+                "title": "",
+                "error": "",
+                "file_type": "",
+                "sharing_implications": ""
+            },
+            "question": {
+                "title": "",
+                "error": "",
+                "file_type": "",
+                "sharing_implications": ""
+            },
+            "exporting": ""
+        },
+        "import": {
+            "question": {
+                "title": "",
+                "subtitle": "",
+                "error": "",
+                "drag_title": "",
+                "file_type": "",
+                "file_size": "",
+                "upload_success": "",
+                "button": "",
+                "importing": ""
+            },
+            "quiz": {
+                "title": "",
+                "subtitle": "",
+                "error": "",
+                "drag_title": "",
+                "file_type": "",
+                "file_size": "",
+                "upload_success": "",
+                "button": "",
+                "importing": ""
+            }
+        }
+    },
+    "error_messages": {
+        "duplicate_quiz_fail": "",
+        "quiz_name_already_exists": "",
+        "duplicate_question_fail": "",
+        "delete_note_fail": "",
+        "duplicate_note_fail": "",
+        "export_question_fail": "",
+        "add_question_error": "",
+        "results_load_failed": "",
+        "learner_already_exists": "",
+        "learner_not_found": "",
+        "learner_save_failed": "",
+        "learner_email_send_failed": "",
+        "learner_token_conflict": "",
+        "learner_assignment_failed": "",
+        "invalid_email": "",
+        "something_went_wrong": "",
+        "edit_question_failed": "",
+        "template_submission_failed": "",
+        "invite_learner_failed": "",
+        "delete_learner_failed": "",
+        "delete_learners_failed": "",
+        "assign_quiz_failed": "",
+        "unassign_quiz_failed": "",
+        "bulk_import_failed": "",
+        "email_already_taken": "",
+        "invite_org_failed": "",
+        "email_no_match": "",
+        "image_too_large": "",
+        "image_type_unsupported": "",
+        "image_upload_failed": "",
+        "reset_password_confirmation_mismatch": "",
+        "reset_password_weak": "",
+        "current_password_incorrect": "",
+        "invalid_title": "",
+        "email_update_token_invalid": "",
+        "learners_bulk_import": {
+            "missing_name": "",
+            "missing_email": "",
+            "invalid_email": "",
+            "duplicated_email": "",
+            "already_registered": "",
+            "invalid_file_format": {
+                "title": "",
+                "subtitle": ""
+            },
+            "csv_parsing_error": {
+                "title": "",
+                "subtitle": ""
+            },
+            "too_many_rows": {
+                "title": "",
+                "subtitle": ""
+            },
+            "invalid_formatting": {
+                "title": "",
+                "subtitle": ""
+            },
+            "file_too_large": {
+                "title": "",
+                "subtitle": ""
+            }
+        },
+        "entity_import": {
+            "invalid_formatting": {
+                "title": "",
+                "subtitle": ""
+            },
+            "invalid_zip_file": {
+                "title": "",
+                "subtitle": ""
+            },
+            "invalid_metadata": {
+                "title": "",
+                "subtitle": ""
+            },
+            "file_too_large": {
+                "title": "",
+                "subtitle": ""
+            }
+        },
+        "invalid_email_update": "",
+        "character_limit_error": ""
+    },
+    "success_messages": {
+        "quiz_link_copied": "",
+        "quiz_deleted": "",
+        "quiz_created": "",
+        "note_created": "",
+        "note_deleted": "",
+        "note_updated": "",
+        "note_duplicated": "",
+        "quiz_duplicated": "",
+        "quiz_updated": "",
+        "quiz_order_updated": "",
+        "quiz_published": "",
+        "quiz_unpublished": "",
+        "quiz_assessment_mode_updated": "",
+        "question_created": "",
+        "question_added": "",
+        "question_updated": "",
+        "question_deleted": "",
+        "question_copied": "",
+        "question_imported": "",
+        "quiz_imported": "",
+        "no_questions_found": "",
+        "learner_invitation_sent": "",
+        "learner_invitation_resent": "",
+        "learner_deleted": "",
+        "learners_deleted": "",
+        "learner_assigned": "",
+        "learners_assigned_plural": "",
+        "learner_unassigned": "",
+        "learners_unassigned_plural": "",
+        "password_updated": "",
+        "email_updated": "",
+        "question_created_2": ""
+    },
+    "loading_messages": {
+        "loading": "Yükleniyor...",
+        "saving": "",
+        "duplicating": "",
+        "learners": "",
+        "loading_library_questions": "",
+        "uploading_image": "",
+        "assigning_quiz_to_learners": "",
+        "sending_invitation": "",
+        "creating": "",
+        "assigning_quiz_to_learners_description": ""
+    },
+    "preview": {
+        "show_explanations": "",
+        "hide_explanations": "",
+        "next_explanation": "",
+        "previous_explanation": "",
+        "no_explanations": "",
+        "add": ""
+    },
+    "select_languages": {
+        "english": "",
+        "spanish": "",
+        "french": "",
+        "mandarin": ""
+    },
+    "library_metadata": {
+        "tags_slugs": {
+            "easy": "",
+            "human-rights": "",
+            "journalism": "",
+            "intermediate": "",
+            "for-everyone": "",
+            "mobile": ""
+        }
+    },
+    "get_started": {
+        "title": "",
+        "description": "",
+        "organization_name_required": "",
+        "email_required": "",
+        "org_type_label": "",
+        "loading": "",
+        "org_types": {
+            "educational": "",
+            "healthcare": "",
+            "business": "",
+            "cibersecurity": "",
+            "non_profit": "",
+            "individual": ""
+        },
+        "button_sign_up": "",
+        "validation": {
+            "org_name_required": "",
+            "email_required": "",
+            "invalid_email": ""
+        },
+        "success": {
+            "title": "",
+            "description": "",
+            "didnt_receive": ""
+        },
+        "errors": {
+            "create_space_failed": ""
+        }
+    },
+    "create_space": {
+        "form_title": "",
+        "form_description": "",
+        "beta_lead": "",
+        "checking_invitation": "",
+        "email_label": "",
+        "password_label": "",
+        "confirm_password_label": "",
+        "privacy_consent_label": "",
+        "privacy_consent_aria_label": "",
+        "button_create": "",
+        "validation": {
+            "email_required": "",
+            "password_required": "",
+            "password_min_length": "",
+            "confirm_password_required": "",
+            "privacy_policy_required": "",
+            "passwords_mismatch": ""
+        },
+        "success": {
+            "title": "",
+            "description": "",
+            "button": ""
+        },
+        "title": "",
+        "subtitle": "",
+        "errors": {
+            "create_space_failed": ""
+        }
+    },
+    "beta": {
+        "label": "BETA",
+        "message": "Shira geliştirme aşamasında olduğundan sorunlar yaşayabilirsiniz.",
+        "click_here": "Buraya tıklayın",
+        "feedback_text": "ve geri bildiriminizi paylaşın veya Shira için sırada ne olduğunu öğrenin!"
+    },
+    "left_menu": {
+        "dashboard": "",
+        "support": "",
+        "settings": "",
+        "logout": ""
+    },
+    "questions": {
+        "edit": {
+            "tab_header": ""
+        }
+    }
+}
