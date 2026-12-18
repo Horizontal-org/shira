@@ -8,6 +8,7 @@ import {
   InvalidZipStructureException,
 } from '../exceptions'
 import { IMPORT_MAX_ZIP_ENTRIES } from 'src/utils/environment/import-limits.environment'
+import { QuestionImportErrorCode } from '../exceptions/errors/question-import.error-codes'
 
 const MAX_UNCOMPRESSED_SIZE = 300 * 1024 * 1024 // 300MB, shared by single-question and whole-quiz imports
 
@@ -38,6 +39,17 @@ export class ZipImportService {
     const instance = plainToInstance(cls, parsed)
     const errors = await validate(instance as object)
     if (errors.length > 0) {
+      const explanationTextTooLong = errors.some((error) =>
+        error.property === 'explanations' && error.children?.some((explanationError) =>
+          explanationError.property === 'text' && explanationError.constraints?.maxLength,
+        ),
+      )
+      if (explanationTextTooLong) {
+        throw new InvalidQuestionMetadataException(
+          'Explanation text must be 1000 characters or fewer',
+          QuestionImportErrorCode.ExplanationTooLong,
+        )
+      }
       throw new InvalidQuestionMetadataException(
         errors.map((error) => Object.values(error.constraints ?? {}).join(', ')).join('; '),
       )
