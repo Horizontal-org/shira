@@ -38,39 +38,5 @@ pipeline {
               }
             }
         }
-        stage ('Deploy for beta') {
-            when {
-                branch 'beta'  
-            }
-            steps {
-            
-              script {
-                
-                try {
-                  mattermostSend (
-                    color: "#2A42EE", 
-                    message: "Build STARTED FOR BETA: ${env.JOB_NAME} #${env.BUILD_NUMBER} (<${env.BUILD_URL}|Link to build>)"
-                  )
-
-                  sh 'ssh -tt -o StrictHostKeyChecking=no root@beta.space.shira.app "/home/shira/jenkins/beta.sh"'
-                
-                } catch (e) {
-                    currentBuild.result = "FAILURE"
-                } finally {
-                  if(currentBuild.result == "FAILURE") {
-                    mattermostSend (
-                      color: "danger", 
-                      message: "Build FAILED FOR BETA: ${env.JOB_NAME} #${env.BUILD_NUMBER} (<${env.BUILD_URL}|Link to build>)"
-                    )
-                  } else {
-                    mattermostSend (
-                      color: "good", 
-                      message: "Build SUCCESS FOR BETA: ${env.JOB_NAME} #${env.BUILD_NUMBER} (<${env.BUILD_URL}|Link to build>)"
-                    )
-                  }
-                }                
-              }
-            }
-        }
     }
 }
