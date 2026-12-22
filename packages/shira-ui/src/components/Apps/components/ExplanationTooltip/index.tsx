@@ -105,6 +105,11 @@ const ExplanationTooltip: FunctionComponent<Props> = ({
         reference.style.position = 'relative';
         reference.style.background = "white"
 
+        // Override a white background on a highlighted element so its text remains readable
+        if (getComputedStyle(reference).color === 'rgb(255, 255, 255)') {
+          reference.style.color = '#242424';
+        }
+
         if (parentDiv) {
           parentDiv.style.zIndex = '4';
         }
