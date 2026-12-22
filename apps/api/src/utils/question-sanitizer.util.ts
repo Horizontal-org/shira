@@ -74,7 +74,7 @@ export class QuestionSanitizer {
         'table', 'thead', 'tbody', 'tfoot', 'tr', 'th', 'td', 'colgroup', 'col',
         
         // Other content
-        'blockquote', 'hr', 'a', 'span', 'div', 'mark',
+        'blockquote', 'hr', 'a', 'button', 'span', 'div', 'mark',
         
         // Images
         'img'
@@ -82,6 +82,7 @@ export class QuestionSanitizer {
       
       allowedAttributes: {
         'a': ['href', 'title', 'target', 'rel'],
+        'button': ['type', 'href', 'title', 'target', 'rel'],
         'img': ['src', 'alt', 'width', 'height', 'data-image-id', 'data-original-width', 'data-original-height', 'data-original-filename', 'data-explanation', 'data-position'],
         'span': ['style', 'class', 'id', 'data-explanation', 'data-position'],
         'div': ['style', 'class', 'id', 'data-position', 'data-attachment-type', 'data-explanation'],
@@ -93,8 +94,8 @@ export class QuestionSanitizer {
         'tbody': ['style', 'class'],
         'tfoot': ['style', 'class'],
         'tr': ['style', 'class'],
-        'th': ['style', 'class', 'colspan', 'rowspan'],
-        'td': ['style', 'class', 'colspan', 'rowspan'],
+        'th': ['style', 'class', 'colspan', 'rowspan', 'data-explanation'],
+        'td': ['style', 'class', 'colspan', 'rowspan', 'data-explanation'],
         'colgroup': ['style', 'class'],
         'col': ['style', 'class'],
         
