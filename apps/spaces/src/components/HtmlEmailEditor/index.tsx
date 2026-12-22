@@ -44,6 +44,9 @@ export const HtmlEmailEditor = ({
   const [activeExplanation, setActiveExplanation] = useState<number | null>(null)
   const [showExplanationButtonTooltip, setShowExplanationButtonTooltip] = useState(false)
   const selectedExplanation = useStore(state => state.selectedExplanation)
+  const explanationIndexesRef = useRef(
+    new Set(getExplanationMarkRanges(initialContent ?? '').map(({ index }) => index))
+  )
 
   // Recheck syntax issues and text length when content changes
   const issues = useMemo(() => htmlSyntaxIssues(source), [source])
@@ -88,6 +91,17 @@ export const HtmlEmailEditor = ({
           EditorView.updateListener.of((update) => {
             if (update.docChanged) {
               const value = update.state.doc.toString()
+              const currentExplanationIndexes = new Set(
+                getExplanationMarkRanges(value).map(({ index }) => index)
+              )
+              // Remove explanation entries whose annotated HTML element was deleted.
+              explanationIndexesRef.current.forEach((index) => {
+                if (!currentExplanationIndexes.has(index)) {
+                  useStore.getState().deleteExplanation(index)
+                }
+              })
+              explanationIndexesRef.current = currentExplanationIndexes
+
               setSource(value)
               onChangeRef.current(value)
             }
@@ -102,6 +116,9 @@ export const HtmlEmailEditor = ({
 
     // Exposes the instance to the remaining effects and initializes selection state
     view.current = editor
+    explanationIndexesRef.current = new Set(
+      getExplanationMarkRanges(editor.state.doc.toString()).map(({ index }) => index)
+    )
     updateExplanationSelection(editor)
 
     return () => {
