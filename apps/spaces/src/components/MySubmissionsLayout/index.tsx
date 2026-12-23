@@ -9,6 +9,7 @@ import {
   useAdminSidebar,
 } from "@horizontal-org/shira-ui";
 import { useNavigate } from "react-router-dom";
+import { PlanUpgradeSidebar } from "../PlanUpgradeSidebar";
 import { Trans, useTranslation } from "react-i18next";
 import { FiArrowLeft } from "react-icons/fi";
 import {
@@ -122,6 +123,7 @@ export const MySubmissionsLayout = () => {
         selectedItemLabel={
           menuItems.find((m) => m.path === "/template-library").label
         }
+        footerContent={<PlanUpgradeSidebar />}
       />
 
       <LayoutMainContent $isCollapsed={isCollapsed}>

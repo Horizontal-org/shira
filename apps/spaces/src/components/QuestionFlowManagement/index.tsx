@@ -87,7 +87,7 @@ export const QuestionFlowManagement: FunctionComponent<Props> = ({
       ) {
         return { isValid: false, reason: 'html' }
       }
-      return isQuestionContentStepValid(activeQuestion)
+      return isQuestionContentStepValid(activeQuestion, explanations)
     }
 
     return { isValid: true }
@@ -97,7 +97,9 @@ export const QuestionFlowManagement: FunctionComponent<Props> = ({
   const nextTooltipLabel =
     stepValidation.reason === 'html'
       ? t('create_question.html_editor.fix_errors')
-      : stepValidation.reason === 'characterLimit'
+      : stepValidation.reason === 'explanationCharacterLimit'
+        ? t('create_question.explanation_character_limit_tooltip')
+        : stepValidation.reason === 'characterLimit'
         ? t('create_question.header_character_limit_tooltip')
         : t('create_question.header_required_tooltip')
 

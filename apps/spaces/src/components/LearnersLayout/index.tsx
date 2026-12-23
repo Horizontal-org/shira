@@ -23,6 +23,7 @@ import { useSub } from "../../hooks/useSub";
 import { ViewPlansModal } from "../modals/ViewPlansModal";
 import { MobileResponsivenessBanner } from "../MobileResponsivenessBanner";
 import { customMenuItems } from "../../utils/customMenuItems";
+import { PlanUpgradeSidebar } from "../PlanUpgradeSidebar";
 
 interface Props { }
 
@@ -150,6 +151,7 @@ export const LearnersLayout: FunctionComponent<Props> = () => {
         menuItems={menuItems}
         onCollapse={handleCollapse}
         selectedItemLabel={menuItems.find(m => m.path === '/learner').label}
+        footerContent={<PlanUpgradeSidebar />}
       />
 
       <LayoutMainContent $isCollapsed={isCollapsed}>

@@ -27,7 +27,10 @@
         "reset_password": "Forgot your password?",
         "login_header_button": "Log in",
         "loading_button": "Logging in...",
-        "error_message": "Error: Your email address or password is incorrect."
+        "error_message": "Error: Your email address or password is incorrect.",
+        "session_expired_title": "You have been logged out",
+        "session_expired_description": "You were automatically logged out because your session expired. Log in again to continue.",
+        "session_expired_action": "OK"
     },
     "reset_password": {
         "title": "Reset password",
@@ -66,7 +69,9 @@
         "create_quiz_button": "Create new quiz",
         "use_a_quiz_template_button": "Use a quiz template",
         "empty_state": "You don’t have any quizzes yet. Click on the “Create new quiz” button to get started.",
-        "create_limit_reached": "Upgrade your plan to create more quizzes."
+        "create_limit_reached": "Upgrade your plan to create more quizzes.",
+        "upgrade_message": "You are currently on the Starter plan.",
+        "upgrade": "Upgrade"
     },
     "learners": {
         "title": "Learners",
@@ -212,6 +217,7 @@
         "header_title": "Create a new question",
         "header_required_tooltip": "Required fields cannot be left blank",
         "header_character_limit_tooltip": "One or more fields exceed the character limit.",
+        "explanation_character_limit_tooltip": "Explanations must be 1000 characters or fewer.",
         "tabs": {
             "question_info": {
                 "tab_title": "Question info",
@@ -1130,6 +1136,10 @@
             "invalid_metadata": {
                 "title": "Error: Invalid file",
                 "subtitle": "Please make sure the file is a .zip that contains the quiz data, metadata and assets."
+            },
+            "explanation_too_long": {
+                "title": "Error: Explanation is too long",
+                "subtitle": "Each explanation must be 1000 characters or fewer. Please shorten the explanation in metadata.json and try again."
             },
             "file_too_large": {
                 "title": "Error: File is too large",
