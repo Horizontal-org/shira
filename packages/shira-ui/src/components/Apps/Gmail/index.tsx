@@ -102,10 +102,12 @@ export const Gmail: FunctionComponent<Props> = ({
                 {/* Sanitization removes inline handlers; keep email links inert with React handlers. */}
                 <DynamicContent
                   onClick={(event) => {
-                    if ((event.target as Element).closest('a')) event.preventDefault()
+                    const link = (event.target as Element).closest('a, button[href]')
+                    if (link) event.preventDefault()
                   }}
                   onContextMenu={(event) => {
-                    if ((event.target as Element).closest('a')) event.preventDefault()
+                    const link = (event.target as Element).closest('a, button[href]')
+                    if (link) event.preventDefault()
                   }}
                   dangerouslySetInnerHTML={{ __html: sanitizeEmailHtml(content?.outerHTML ?? '') }}
                 />

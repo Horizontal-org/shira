@@ -91,6 +91,14 @@ const ExplanationTooltip: FunctionComponent<Props> = ({
       e.style.zIndex = '0'
       e.style.background = "transparent"
 
+      // Restore the original inline text color when the explanation highlight is removed.
+      const originalColor = e.dataset.explanationOriginalColor;
+      if (originalColor !== undefined) {
+        if (originalColor) e.style.color = originalColor;
+        else e.style.removeProperty('color');
+        delete e.dataset.explanationOriginalColor;
+      }
+
       parentDiv = e.parentElement as HTMLElement;
       if (parentDiv) {
         parentDiv.style.zIndex = '0';
@@ -104,6 +112,14 @@ const ExplanationTooltip: FunctionComponent<Props> = ({
         reference.style.zIndex = '4';
         reference.style.position = 'relative';
         reference.style.background = "white"
+
+        // Override a white background on a highlighted element so its text remains readable
+        if (getComputedStyle(reference).color === 'rgb(255, 255, 255)') {
+          if (reference.dataset.explanationOriginalColor === undefined) {
+            reference.dataset.explanationOriginalColor = reference.style.color;
+          }
+          reference.style.color = '#242424';
+        }
 
         if (parentDiv) {
           parentDiv.style.zIndex = '4';
